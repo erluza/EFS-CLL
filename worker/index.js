@@ -50,7 +50,10 @@ function haversine(a, b, c, d) {
 function parseGps(s) {
   const m = String(s || '').match(/^(\d{2})\/(\d{2})\/(\d{4})\s+(\d{2}):(\d{2}):(\d{2})/);
   if (!m) return 0;
-  return new Date(+m[3], +m[2] - 1, +m[1], +m[4], +m[5], +m[6]).getTime();
+  // El GPS viene en hora de Argentina (UTC-3, sin DST). El Worker corre en
+  // UTC: sin esta corrección la edad del GPS se infla ~3 h y la araña
+  // descarta todas las unidades por "viejas".
+  return Date.UTC(+m[3], +m[2] - 1, +m[1], +m[4] + 3, +m[5], +m[6]);
 }
 
 function etaMinutes(s) {
