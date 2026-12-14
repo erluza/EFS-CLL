@@ -1659,7 +1659,7 @@ async function renderSettings() {
     </div>
     <div class="panel-card settings-section">
       <div class="panel-title">Acerca de</div>
-      <p class="small muted" style="margin:0 0 8px">EFS-CLL es una app local para consultar arribos de todas las líneas y empresas de EFISAT. No pide credenciales en el navegador: el servidor Node las lee de <code>config.local.json</code>.</p>
+      <p class="small muted" style="margin:0 0 8px">EFS-CLL es una app local para consultar arribos de todas las líneas y empresas de EFISAT. No pide credenciales en el navegador: el Worker de Cloudflare las guarda como secretos y nunca llegan al navegador.</p>
       <p class="small muted" style="margin:0">Datos en vivo provistos por el SOAP de SmartMove. La araña y el índice de calles son experimentales.</p>
     </div>
   </div>`;

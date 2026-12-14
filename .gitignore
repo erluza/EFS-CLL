@@ -3,3 +3,5 @@ config.local.json
 data/cache/
 node_modules/
 *.log
+.dev.vars
+.wrangler/

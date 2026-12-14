@@ -1,0 +1,11 @@
+name = "efs-cll"
+main = "worker/index.js"
+compatibility_date = "2024-11-01"
+
+[assets]
+directory = "public"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
+
+[vars]
+SOAP_URL = "https://clswbsas.smartmovepro.net/ModuloParadas/SWParadas.asmx"

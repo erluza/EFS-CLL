@@ -8,30 +8,35 @@ Flujo principal estilo Línea 98 PRO, adaptado a todo el catálogo:
 
 ### LOCALIDAD → CALLE → INTERSECCIÓN → DIRECCIÓN → ARRIBOS
 
-Sin dependencias. Node 18+ y `fetch` nativo.
+Sitio **100% estático** (`public/`) + un **Cloudflare Worker** que actúa como proxy del SOAP y guarda las credenciales como secretos.
 
 </div>
 
-> **Estado:** app local funcional. El servidor lee las credenciales de `config.local.json` (no versionado) o de las variables `EFISAT_USER` / `EFISAT_PASS`. La interfaz nunca pide credenciales al usuario.
+> **Estado:** sitio estático + Cloudflare Worker. Las credenciales viven como secretos del Worker; la interfaz nunca pide credenciales al usuario.
 
 ---
 
 ## Correr
 
+Desarrollo local (con Wrangler):
+
 ```bash
 git clone https://github.com/erluza/EFS-CLL.git
 cd EFS-CLL
-cp config.example.json config.local.json   # completá user/pass
-node server.js
-# http://localhost:3000
+cp .dev.vars.example .dev.vars   # completá EFISAT_USER / EFISAT_PASS
+npx wrangler dev
+# http://localhost:8787
 ```
 
-`PORT=8080 node server.js` para cambiar el puerto.
+Despliegue (Cloudflare Workers + Static Assets):
 
-Orden de lectura de credenciales:
+```bash
+npx wrangler secret put EFISAT_USER
+npx wrangler secret put EFISAT_PASS
+npx wrangler deploy
+```
 
-1. `EFISAT_USER` / `EFISAT_PASS` del entorno.
-2. `config.local.json` (local, gitignoreado).
+El sitio estático vive en `public/` y el Worker (`worker/index.js`) atiende las rutas `/api/*` en el mismo origen, reenviando al SOAP de SmartMove por HTTPS y agregando CORS. Las credenciales viven solo como secretos del Worker: nunca llegan al navegador.
 
 ## Flujo principal
 
@@ -64,13 +69,13 @@ La UI muestra siempre el **nombre público** de la línea (`159 1`, `98`, `LINEA
 
 ## Índice geográfico
 
-`data/stop-index.json` tiene 27.545 paradas de 179 líneas activas. A partir de ese índice y de las localidades declaradas por cada línea, el servidor arma `data/street-index.json`:
+`public/data/stop-index.json` tiene 27.545 paradas de 179 líneas activas. A partir de ese índice y de las localidades declaradas por cada línea se generó `public/data/street-index.json`:
 
 - 120 localidades
 - 4.507 calles
 - 27.545 paradas
 
-Cada parada se asigna a la localidad más cercana entre las que declara su línea, con centros geocodificados (`data/localities-geo.json`) y correcciones manuales para nombres repetidos (Hudson, Lima, Sáenz Peña, Abasto, Escalada, etc.). El índice se construye en menos de un segundo, se guarda 12 h y se rehace si cambia el índice de paradas. El índice de paradas de la araña puede forzarse con `/api/index/build?force=1`.
+Cada parada se asigna a la localidad más cercana entre las que declara su línea, con centros geocodificados (`data/localities-geo.json`) y correcciones manuales para nombres repetidos (Hudson, Lima, Sáenz Peña, Abasto, Escalada, etc.). Ambos índices son archivos JSON estáticos versionados; el Worker los lee desde los assets. `/api/index/build` y `/api/geo/build` reportan el estado listo (no reconstruyen en runtime).
 
 ## Endpoints
 
@@ -101,7 +106,7 @@ Cada parada se asigna a la localidad más cercana entre las que declara su líne
 
 ## Datos
 
-`data/catalog.json`: 24 empresas, 202 líneas. Metropol agrupa las 19 empresas del grupo en una sola. 22 empresas activas; 20 con logo y 2 sin logo. Queda 1 par sin nombre, 229/318 (sus líneas `X` están desactivadas). Las localidades por línea vienen del contrabarrido Alfa/Beta (calles propias de cada línea, validadas con `RecuperarLineaPorLocalidad`).
+`public/data/catalog.json`: 24 empresas, 202 líneas. Metropol agrupa las 19 empresas del grupo en una sola. 22 empresas activas; 20 con logo y 2 sin logo. Queda 1 par sin nombre, 229/318 (sus líneas `X` están desactivadas). Las localidades por línea vienen del contrabarrido Alfa/Beta (calles propias de cada línea, validadas con `RecuperarLineaPorLocalidad`).
 
 Nombres incorporados: **Vuelta de Rocha S.A.T.C.I.** (línea 64, ent 627/emp 1046), **Línea 71 S.A.** (línea 71, ent 73/emp 134), **Emp. Tandilense S.A.** (línea 152, ent 81/emp 141), **Línea 213 S.A.T.** (operadora de la línea 53, ent 86/emp 145). **MOSJSA (Desaparecida)** pasó a llamarse **Líneas Comunales F. Varela**. **El Nuevo Halcón S.A. (Desaparecida)** quedó desactivada.
 
@@ -113,7 +118,7 @@ Nombres incorporados: **Vuelta de Rocha S.A.T.C.I.** (línea 64, ent 627/emp 104
 - Caché: paradas 6 h, calles/intersecciones/paradas 10 min, recorridos 15 min, arribos 8 s, rastreador 15 s, araña 120 s.
 - `SSURQUIZA (92)` no tiene paradas por SOAP; su pantalla queda vacía.
 - La asignación de localidad es geográfica y puede fallar en límites muy finos; el breadcrumb y la búsqueda global permiten llegar igual.
-- `config.local.json` no se versiona. Usá `config.example.json` como plantilla.
+- Credenciales: secretos del Worker (`wrangler secret put EFISAT_USER` / `EFISAT_PASS`). Para local, copiá `.dev.vars.example` a `.dev.vars` (gitignoreado).
 - Logos e iconografía: logos locales de empresas y Font Awesome Free local. Los datos en vivo provienen del SOAP de SmartMove.
 
 ---
