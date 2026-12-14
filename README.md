@@ -14,13 +14,11 @@
 
 <p align="center">
   <a href="https://efscll.vercel.app"><img alt="Sitio en vivo (Vercel)" src="https://img.shields.io/badge/Vercel-efscll.vercel.app-111827?style=for-the-badge"></a>
-  <a href="https://efs-cll.videodoomerargentina.workers.dev"><img alt="Worker (Cloudflare)" src="https://img.shields.io/badge/Cloudflare_Worker-API%20SOAP-F48120?style=for-the-badge"></a>
   <a href="LICENSE"><img alt="Licencia MIT" src="https://img.shields.io/badge/Licencia-MIT-087a55?style=for-the-badge"></a>
 </p>
 
 <p align="center">
   <a href="https://efscll.vercel.app"><b>Sitio en vivo</b></a> ·
-  <a href="https://efs-cll.videodoomerargentina.workers.dev">Worker</a> ·
   <a href="#correr-en-local">Correr en local</a> ·
   <a href="#endpoints">Endpoints</a>
 </p>
