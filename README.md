@@ -1,21 +1,102 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/logo-white-bg.png">
-    <img src="assets/logo.png" alt="EFS-CLL" width="420">
+    <img src="assets/logo.png" alt="EFS-CLL" width="440">
   </picture>
 </p>
 
-# EFS-CLL
+<h1 align="center">EFS-CLL</h1>
 
-Consulta de arribos de colectivos en tiempo real para todas las líneas y empresas de EFISAT. El recorrido habitual es localidad, calle, intersección, dirección y arribos, en ese orden. También se puede navegar por empresa y línea.
+<p align="center">
+  Arribos de colectivos en tiempo real para todas las líneas y empresas de EFISAT.<br>
+  Localidad → calle → intersección → dirección → arribos.
+</p>
 
-Sitio publicado: https://efs-cll.videodoomerargentina.workers.dev
+<p align="center">
+  <a href="https://efscll.vercel.app"><img alt="Sitio en vivo (Vercel)" src="https://img.shields.io/badge/Vercel-efscll.vercel.app-111827?style=for-the-badge"></a>
+  <a href="https://efs-cll.videodoomerargentina.workers.dev"><img alt="Worker (Cloudflare)" src="https://img.shields.io/badge/Cloudflare_Worker-API%20SOAP-F48120?style=for-the-badge"></a>
+  <a href="LICENSE"><img alt="Licencia MIT" src="https://img.shields.io/badge/Licencia-MIT-087a55?style=for-the-badge"></a>
+</p>
 
-La app muestra el nombre público de cada línea (`159 1`, `98`, `LINEA 338 (TALP)`). El código interno del catálogo solo aparece en las URLs.
+<p align="center">
+  <a href="https://efscll.vercel.app"><b>Sitio en vivo</b></a> ·
+  <a href="https://efs-cll.videodoomerargentina.workers.dev">Worker</a> ·
+  <a href="#correr-en-local">Correr en local</a> ·
+  <a href="#endpoints">Endpoints</a>
+</p>
 
-## Uso
+---
 
-### Local
+## Capturas
+
+<table>
+  <tr>
+    <td width="50%"><img src="assets/screenshots/home.jpg" alt="Inicio: elegir localidad"><br><sub>Inicio: 120 localidades, búsqueda de calles y accesos rápidos.</sub></td>
+    <td width="50%"><img src="assets/screenshots/empresas.jpg" alt="Empresas y logos"><br><sub>Empresas con logo. Las líneas muestran su número público, no el código interno.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="assets/screenshots/arribos71.jpg" alt="Arribos línea 71"><br><sub>Arribos de la línea 71 en Maipú: ETA, coche, chofer, desvío y GPS.</sub></td>
+    <td width="50%"><img src="assets/screenshots/mapa71.jpg" alt="Mapa de la línea 71"><br><sub>Mapa de la línea 71: recorrido, 245 paradas y filtros por bandera.</sub></td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="assets/screenshots/arana.jpg" alt="Araña: radar de flota"><br><sub>Araña: radar de flota desde el Obelisco. Las unidades aparecen en vivo por SSE.</sub></td>
+  </tr>
+</table>
+
+## Cómo funciona
+
+En el inicio se elige una localidad, después una calle y una intersección. El último paso muestra una tarjeta por línea y bandera, o junta todos los arribos del cruce en una sola pantalla.
+
+La pantalla de arribos muestra ETA, coche, chofer con legajo, desvío, edad del GPS y accesibilidad. Se actualiza cada 25 segundos. Desde ahí se puede compartir la parada, ver la ubicación del coche y seguir una unidad.
+
+También hay navegación por empresa y línea, con botón directo al mapa de cada línea. El botón Cerca mío usa el GPS y abre la esquina más cercana del índice.
+
+## Funciones
+
+- **Mapa de línea:** recorrido completo con todas las paradas, búsqueda, filtros por bandera y ficha por parada con enlace a sus arribos.
+- **Araña:** barrido de flota en un radio de hasta 150 km, con empresas seleccionables, centro en el Obelisco por defecto y exportación CSV.
+- **Rastreador:** busca un coche por línea y devuelve su GPS más fresco.
+- **Favoritos:** cruces, paradas y coches guardados en el navegador.
+- **Diseño responsive:** una columna en el teléfono y dos en escritorio, con tema claro, oscuro o automático e iconos Font Awesome locales.
+
+## Datos
+
+| | |
+|---|---|
+| Empresas activas | 22 (24 en el catálogo, con las desactivadas) |
+| Líneas activas | 179 |
+| Localidades | 120 |
+| Calles en el índice | 4.507 |
+| Paradas indexadas | 27.545 |
+| Empresas con logo | 20 de 22 |
+
+Metropol agrupa a sus 19 empresas en una sola entrada. Los logos se identificaron con BondiMaps y viven en `public/logos/`. Unión Platense + TALP y las tres operadoras de las comunales de Florencio Varela se muestran en un solo grupo.
+
+Cada parada se asigna a la localidad más cercana entre las que declara su línea. Los centros de esa asignación están en `data/localities-geo.json`. SSURQUIZA (línea 92) devuelve 87 paradas por SOAP en la consulta actual.
+
+Las líneas sin arribos quedan desactivadas, no borradas. El último barrido completo cubrió 23 líneas y 639 paradas, con 0 arribos (`data/disabled-sweep.json`).
+
+## Endpoints
+
+El Worker atiende estas rutas en el mismo origen que el sitio:
+
+| Ruta | Uso |
+|---|---|
+| `/api/health` | Estado y credenciales cargadas |
+| `/api/catalog` | Empresas, líneas y localidades |
+| `/api/geo/localities` · `/api/geo/calles` · `/api/geo/inters` | Localidad, calle e intersección |
+| `/api/geo/stops` · `/api/geo/arrivals` | Paradas del cruce y arribos de todas sus líneas |
+| `/api/geo/search` · `/api/geo/near` | Búsqueda global de calles y esquina más cercana |
+| `/api/stops?line=` | Todas las paradas de una línea |
+| `/api/arrivals?line=&stop=` | Arribos en una parada |
+| `/api/route?line=` | Recorrido para el mapa |
+| `/api/track?line=&coche=` | Posición de un coche |
+| `/api/nearby?lat=&lon=` | Paradas cercanas (empresa o línea) |
+| `/api/calles` · `/api/intersecciones` · `/api/paradas` | Atajo por calle dentro de una línea |
+| `/api/spider` · `/api/spider/stream` | Araña JSON y en vivo por SSE |
+| `/api/geo/status` · `/api/index/status` | Estado de los índices |
+
+## Correr en local
 
 ```bash
 git clone https://github.com/erluza/EFS-CLL.git
@@ -24,7 +105,9 @@ cp .dev.vars.example .dev.vars   # EFISAT_USER y EFISAT_PASS
 npx wrangler dev
 ```
 
-### Cloudflare
+## Despliegue
+
+El sitio es estático (`public/`) y el backend es el Worker (`worker/index.js`). En Cloudflare:
 
 ```bash
 npx wrangler secret put EFISAT_USER
@@ -32,50 +115,16 @@ npx wrangler secret put EFISAT_PASS
 npx wrangler deploy
 ```
 
-`public/` contiene el sitio estático. `worker/index.js` atiende las rutas `/api/*`, llama al SOAP de SmartMove por HTTPS y agrega CORS. Las credenciales quedan como secretos del Worker y no llegan al navegador.
-
-## Cómo se usa
-
-En el inicio se elige una localidad. Después se elige calle e intersección, y en el último paso la dirección o bandera. Cada tarjeta muestra línea, empresa y parada; el acceso superior junta todos los arribos del cruce.
-
-La pantalla de arribos muestra ETA, coche, chofer, desvío, edad del GPS y accesibilidad. Se actualiza cada 25 segundos y se pausa con la pestaña oculta. Desde ahí se puede seguir un coche, ver su ubicación, compartirlo o guardarlo en favoritos.
-
-El botón Cerca mío usa el GPS y abre la esquina más cercana. La búsqueda del inicio encuentra localidades y calles en todo el catálogo.
-
-## Funciones
-
-Hay un explorador alternativo por empresa, línea y parada, con búsqueda en cada paso y acceso directo al mapa de cada línea. El mapa dibuja el recorrido y todas las paradas, permite filtrar por bandera y abre una ficha por parada con enlace a sus arribos.
-
-La araña es un radar de flota experimental. Parte del Obelisco por defecto, abarca hasta 150 km con empresas y paradas configurables, y dibuja las unidades a medida que aparecen por SSE. También exporta CSV y deja una tabla resumen en la consola del navegador.
-
-El diseño tiene dos columnas en escritorio y una en el teléfono, con tema claro, oscuro o automático. Los íconos son Font Awesome local. Hay modo demo y PWA en Ajustes.
-
-## Datos
-
-El catálogo (`public/data/catalog.json`) lista 24 empresas y 202 líneas, de las cuales 22 empresas y 179 líneas están activas. Metropol agrupa a sus 19 empresas en una sola entrada.
-
-Los índices estáticos suman 120 localidades, 4.507 calles y 27.545 paradas. Cada parada se asigna a la localidad más cercana entre las que declara su línea. Los centros usados para esa asignación están en `data/localities-geo.json`, con correcciones manuales para nombres repetidos.
-
-Siguen desactivadas las líneas sin arribos tras un barrido completo: 23 líneas, 639 paradas chequeadas y 0 arribos (`data/disabled-sweep.json`). El Nuevo Halcón S.A. está entre ellas.
-
-SSURQUIZA (línea 92) sí devuelve paradas por SOAP: 87 en la consulta actual.
-
-Los logos de empresa están en `public/logos/`, identificados con BondiMaps. Veinte de las 22 empresas activas tienen logo. Unión Platense y TALP, y las tres operadoras de las comunales de Florencio Varela, se muestran en un solo grupo.
-
-## Endpoints del Worker
-
-El Worker expone el catálogo y la salud en `/api/catalog` y `/api/health`. Para el flujo geográfico usa `/api/geo/localities`, `/api/geo/calles`, `/api/geo/inters`, `/api/geo/stops`, `/api/geo/arrivals`, `/api/geo/search` y `/api/geo/near`.
-
-Para el explorador por línea usa `/api/stops`, `/api/arrivals`, `/api/route`, `/api/track`, `/api/nearby`, `/api/lines` y `/api/localities`, además de `/api/calles`, `/api/intersecciones` y `/api/paradas` en el atajo por calle.
-
-La araña responde en `/api/spider` y en `/api/spider/stream` por SSE. El estado de los índices se consulta en `/api/index/status` y `/api/geo/status`.
+En Vercel, `vercel.json` reenvía `/api/*` al Worker, así el navegador sigue hablando con el mismo origen. Las credenciales quedan solo como secretos del Worker.
 
 ## Notas
 
-El SOAP pide el envelope .NET con `c:root="1"`, `i:type="d:…"` y `<v:Header />`. Los tiempos de caché son 6 h para paradas, 10 min para calles e intersecciones, 15 min para recorridos y rastreo, 8 s para arribos y 120 s para la araña.
+El SOAP pide el envelope .NET con `c:root="1"`, `i:type="d:…"` y `<v:Header />`. Cachés: paradas 6 h, recorridos 15 min, arribos 8 s, araña 120 s.
 
-La asignación por localidad puede fallar en límites finos entre barrios. El breadcrumb y la búsqueda global permiten llegar a la parada correcta aunque la localidad asignada no sea la esperada.
+La asignación por localidad puede fallar en límites finos entre barrios. El breadcrumb y la búsqueda global permiten llegar igual a la parada correcta.
 
 ---
 
-Consultas/DMCA: [erluzamanca@gmail.com](mailto:erluzamanca@gmail.com)
+<p align="center">
+  Consultas/DMCA: <a href="mailto:erluzamanca@gmail.com">erluzamanca@gmail.com</a>
+</p>
