@@ -1,0 +1,8 @@
+Font Awesome Free License
+Fonticons, Inc. (https://fontawesome.com)
+
+This Font Awesome Free download is licensed under a free license that allows you to use it for commercial purposes.
+
+Icons: CC BY 4.0 License (https://creativecommons.org/licenses/by/4.0/)
+Fonts: SIL Open Font License 1.1 (https://opensilver.net/ofl/)
+Code: MIT License (https://opensource.org/licenses/mit)

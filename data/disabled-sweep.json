@@ -1,0 +1,159 @@
+{
+ "fecha": "2026-12-09",
+ "lineas_desactivadas": 23,
+ "lineas_con_paradas": [
+  {
+   "code": "144",
+   "company": "nuevedejulio",
+   "desc": "RONDIN UNIVERSITARI",
+   "stops": 7
+  },
+  {
+   "code": "575",
+   "company": "e42-m68",
+   "desc": "R-1/2",
+   "stops": 55
+  },
+  {
+   "code": "576",
+   "company": "e42-m68",
+   "desc": "R-10/22/24",
+   "stops": 76
+  },
+  {
+   "code": "590",
+   "company": "e42-m68",
+   "desc": "R 32-33",
+   "stops": 76
+  },
+  {
+   "code": "598",
+   "company": "e42-m68",
+   "desc": "R-42",
+   "stops": 57
+  },
+  {
+   "code": "605",
+   "company": "e42-m68",
+   "desc": "R-9/17",
+   "stops": 66
+  },
+  {
+   "code": "674",
+   "company": "e229-m318",
+   "desc": "X",
+   "stops": 26
+  },
+  {
+   "code": "675",
+   "company": "e229-m318",
+   "desc": "X",
+   "stops": 34
+  },
+  {
+   "code": "676",
+   "company": "e229-m318",
+   "desc": "X",
+   "stops": 49
+  },
+  {
+   "code": "714",
+   "company": "metropol",
+   "desc": "M2",
+   "stops": 34
+  },
+  {
+   "code": "1004",
+   "company": "e605-m1021",
+   "desc": "NACIONAL VN",
+   "stops": 23
+  },
+  {
+   "code": "1005",
+   "company": "e605-m1021",
+   "desc": "TATU 1-2",
+   "stops": 112
+  },
+  {
+   "code": "1006",
+   "company": "e605-m1021",
+   "desc": "LIMA KM103",
+   "stops": 5
+  },
+  {
+   "code": "1031",
+   "company": "e605-m1021",
+   "desc": "NACIONAL MV",
+   "stops": 2
+  },
+  {
+   "code": "681",
+   "company": "e369-m752",
+   "desc": "148",
+   "stops": 17
+  }
+ ],
+ "paradas_totales": 639,
+ "pasadas_por_todas_las_paradas": 3,
+ "consultas_arribos": 1883,
+ "combinaciones_parada_localidad": 1299,
+ "arribos_encontrados": 0,
+ "lineas_sin_paradas": [
+  {
+   "code": "315",
+   "company": "e156-m226",
+   "desc": "ZARATE"
+  },
+  {
+   "code": "647",
+   "company": "metropol",
+   "desc": "F"
+  },
+  {
+   "code": "653",
+   "company": "metropol",
+   "desc": "M"
+  },
+  {
+   "code": "673",
+   "company": "e229-m318",
+   "desc": "X"
+  },
+  {
+   "code": "677",
+   "company": "e229-m318",
+   "desc": "X"
+  },
+  {
+   "code": "678",
+   "company": "metropol",
+   "desc": "M"
+  },
+  {
+   "code": "1017",
+   "company": "e605-m1021",
+   "desc": "BOSCH-HOSPITAL"
+  },
+  {
+   "code": "682",
+   "company": "e369-m752",
+   "desc": "502"
+  }
+ ],
+ "conclusion": "Ninguna línea desactivada devolvió arribos. Las 23 siguen desactivadas; El Nuevo Halcón S.A. quedó desactivada.",
+ "lineas_con_paradas_count": 15,
+ "lineas_sin_paradas_count": 8,
+ "el_nuevo_halcon": {
+  "code_148": {
+   "stops": 17,
+   "consultas": 17,
+   "arribos": 0
+  },
+  "code_502": {
+   "stops": 0,
+   "consultas": 0,
+   "arribos": 0
+  },
+  "nota": "Se desactivó después del barrido de 3 pasadas; la línea 148 se chequeó una vez y no devolvió arribos."
+ }
+}

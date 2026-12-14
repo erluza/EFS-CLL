@@ -1,0 +1,5 @@
+config.local.json
+.env
+data/cache/
+node_modules/
+*.log

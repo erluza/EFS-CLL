@@ -1,0 +1,4124 @@
+{
+ "companies": [
+  {
+   "id": "moqsa",
+   "name": "MOQSA",
+   "ent": "4",
+   "emp": "191",
+   "known": true,
+   "lines": [
+    "77",
+    "78",
+    "79",
+    "80",
+    "81",
+    "82",
+    "83",
+    "84",
+    "85",
+    "86",
+    "87",
+    "88",
+    "89",
+    "90",
+    "91",
+    "92"
+   ],
+   "logo": "/logos/moqsa.png"
+  },
+  {
+   "id": "saes",
+   "name": "SAES 85",
+   "ent": "13",
+   "emp": "21",
+   "known": true,
+   "lines": [
+    "340"
+   ],
+   "logo": "/logos/saes.png"
+  },
+  {
+   "id": "eq",
+   "name": "Expreso Quilmes",
+   "ent": "41",
+   "emp": "67",
+   "known": true,
+   "lines": [
+    "515"
+   ],
+   "logo": "/logos/eq.png"
+  },
+  {
+   "id": "unionplatense",
+   "name": "Unión Platense / TALP 338",
+   "ent": "229",
+   "emp": "449",
+   "known": true,
+   "lines": [
+    "95",
+    "130",
+    "169",
+    "281",
+    "282",
+    "283",
+    "284",
+    "285",
+    "286",
+    "287",
+    "288",
+    "289",
+    "290",
+    "796",
+    "1028",
+    "1032"
+   ],
+   "logo": "/logos/unionplatense.png",
+   "logos": [
+    "/logos/unionplatense.png",
+    "/logos/talp.png"
+   ]
+  },
+  {
+   "id": "nuevedejulio",
+   "name": "Nueve de Julio La Plata",
+   "ent": "230",
+   "emp": "319",
+   "known": true,
+   "lines": [
+    "141",
+    "144",
+    "145",
+    "146",
+    "147",
+    "148"
+   ],
+   "logo": "/logos/nuevedejulio.png"
+  },
+  {
+   "id": "tubus",
+   "name": "TUBUS",
+   "ent": "399",
+   "emp": "856",
+   "known": true,
+   "lines": [
+    "361",
+    "362",
+    "363",
+    "364",
+    "365",
+    "366"
+   ]
+  },
+  {
+   "id": "autobusesbsas",
+   "name": "Autobuses Azul",
+   "ent": "121",
+   "emp": "1029",
+   "known": true,
+   "lines": [
+    "1034",
+    "1035",
+    "1081",
+    "1087",
+    "1088"
+   ],
+   "logo": "/logos/autobusesbsas.png"
+  },
+  {
+   "id": "linea7",
+   "name": "Línea 7 La Plata",
+   "ent": "160",
+   "emp": "230",
+   "known": true,
+   "lines": [
+    "367",
+    "368",
+    "369"
+   ],
+   "logo": "/logos/linea7.png"
+  },
+  {
+   "id": "metropol",
+   "name": "Metropol",
+   "ent": "25",
+   "emp": "",
+   "known": true,
+   "lines": [
+    "198",
+    "199",
+    "200",
+    "201",
+    "202",
+    "203",
+    "204",
+    "205",
+    "206",
+    "207",
+    "208",
+    "209",
+    "210",
+    "211",
+    "212",
+    "213",
+    "214",
+    "215",
+    "216",
+    "217",
+    "218",
+    "219",
+    "220",
+    "221",
+    "236",
+    "237",
+    "647",
+    "653",
+    "678",
+    "714",
+    "716"
+   ],
+   "logo": "/logos/metropol.png"
+  },
+  {
+   "id": "e42-m68",
+   "name": "Transportes La Perlita S.A.",
+   "ent": "42",
+   "emp": "68",
+   "known": true,
+   "lines": [
+    "571",
+    "572",
+    "573",
+    "574",
+    "575",
+    "576",
+    "577",
+    "578",
+    "579",
+    "580",
+    "581",
+    "582",
+    "583",
+    "584",
+    "585",
+    "586",
+    "587",
+    "588",
+    "589",
+    "590",
+    "591",
+    "592",
+    "593",
+    "594",
+    "595",
+    "596",
+    "597",
+    "598",
+    "599",
+    "600",
+    "601",
+    "602",
+    "603",
+    "604",
+    "605",
+    "621",
+    "622",
+    "623",
+    "624",
+    "625",
+    "626",
+    "627",
+    "628",
+    "629",
+    "630",
+    "631",
+    "632",
+    "633",
+    "634",
+    "635",
+    "636"
+   ],
+   "logo": "/logos/e42-m68.png"
+  },
+  {
+   "id": "e156-m226",
+   "name": "Micro Ómnibus Tigre S.A.",
+   "ent": "156",
+   "emp": "226",
+   "known": true,
+   "lines": [
+    "302",
+    "303",
+    "304",
+    "305",
+    "306",
+    "307",
+    "308",
+    "309",
+    "310",
+    "311",
+    "312",
+    "313",
+    "314",
+    "315"
+   ],
+   "logo": "/logos/e156-m226.png"
+  },
+  {
+   "id": "e605-m1021",
+   "name": "SIT Zárate",
+   "ent": "605",
+   "emp": "1021",
+   "known": true,
+   "lines": [
+    "999",
+    "1000",
+    "1001",
+    "1002",
+    "1003",
+    "1004",
+    "1005",
+    "1006",
+    "1007",
+    "1017",
+    "1031"
+   ]
+  },
+  {
+   "id": "e75-m136",
+   "name": "Línea Sesenta S.A.",
+   "ent": "75",
+   "emp": "136",
+   "known": true,
+   "lines": [
+    "294",
+    "295",
+    "296",
+    "297",
+    "298",
+    "299",
+    "300",
+    "301"
+   ],
+   "logo": "/logos/e75-m136.png"
+  },
+  {
+   "id": "e97-m269",
+   "name": "ERSA",
+   "ent": "97",
+   "emp": "269",
+   "known": true,
+   "lines": [
+    "956",
+    "957",
+    "958",
+    "959",
+    "960",
+    "961",
+    "962"
+   ],
+   "logo": "/logos/e97-m269.png"
+  },
+  {
+   "id": "e121-m299",
+   "name": "Líneas Comunales F. Varela",
+   "ent": "121",
+   "emp": "299",
+   "known": true,
+   "lines": [
+    "1095",
+    "1096",
+    "1097",
+    "1098",
+    "1100",
+    "1101"
+   ],
+   "logo": "/logos/comunales-primera-junta.png",
+   "logos": [
+    "/logos/comunales-primera-junta.png",
+    "/logos/comunales-la-colorada.png",
+    "/logos/comunales-san-vicente.png"
+   ]
+  },
+  {
+   "id": "e628-m1045",
+   "name": "Yitos S.A.",
+   "ent": "628",
+   "emp": "1045",
+   "known": true,
+   "lines": [
+    "1068",
+    "1069",
+    "1070",
+    "1071",
+    "1072",
+    "1073"
+   ],
+   "logo": "/logos/e628-m1045.png"
+  },
+  {
+   "id": "e229-m318",
+   "name": "Empresa ent 229/emp 318",
+   "ent": "229",
+   "emp": "318",
+   "known": false,
+   "lines": [
+    "673",
+    "674",
+    "675",
+    "676",
+    "677"
+   ]
+  },
+  {
+   "id": "e369-m752",
+   "name": "El Nuevo Halcón S.A. (Desaparecida)",
+   "ent": "369",
+   "emp": "752",
+   "known": false,
+   "lines": [
+    "681",
+    "682"
+   ],
+   "disabled": true
+  },
+  {
+   "id": "e71-m130",
+   "name": "Micro Ómnibus General Pacheco S.A.",
+   "ent": "71",
+   "emp": "130",
+   "known": true,
+   "lines": [
+    "143",
+    "533"
+   ],
+   "logo": "/logos/e71-m130.png"
+  },
+  {
+   "id": "e627-m1046",
+   "name": "Vuelta de Rocha S.A.T.C.I.",
+   "ent": "627",
+   "emp": "1046",
+   "known": true,
+   "lines": [
+    "1052"
+   ],
+   "logo": "/logos/e627-m1046.png"
+  },
+  {
+   "id": "e73-m134",
+   "name": "Línea 71 S.A.",
+   "ent": "73",
+   "emp": "134",
+   "known": true,
+   "lines": [
+    "227"
+   ],
+   "logo": "/logos/e73-m134.png"
+  },
+  {
+   "id": "e81-m141",
+   "name": "Emp. Tandilense S.A.",
+   "ent": "81",
+   "emp": "141",
+   "known": true,
+   "lines": [
+    "606"
+   ],
+   "logo": "/logos/e81-m141.png"
+  },
+  {
+   "id": "e86-m145",
+   "name": "Línea 213 S.A.T.",
+   "ent": "86",
+   "emp": "145",
+   "known": true,
+   "lines": [
+    "862"
+   ],
+   "logo": "/logos/e86-m145.png"
+  },
+  {
+   "id": "e106-m163",
+   "name": "Transportes Villa Bosch S.A.",
+   "ent": "106",
+   "emp": "163",
+   "known": true,
+   "lines": [
+    "540"
+   ],
+   "logo": "/logos/e106-m163.png"
+  }
+ ],
+ "lines": {
+  "203": {
+   "code": "203",
+   "desc": "151",
+   "company": "metropol",
+   "ent": "25",
+   "emp": "45",
+   "locs": [
+    "BUENOS AIRES"
+   ],
+   "localidad": "BUENOS AIRES",
+   "app": 0,
+   "empresas": "45",
+   "subCompany": "Micro Ómnibus Doscientos Ocho S.A. (Metropol)",
+   "disabled": false
+  },
+  "210": {
+   "code": "210",
+   "desc": "195",
+   "company": "metropol",
+   "ent": "25",
+   "emp": "71",
+   "locs": [
+    "BUENOS AIRES",
+    "LA PLATA",
+    "PEREYRA"
+   ],
+   "localidad": "BUENOS AIRES",
+   "app": 0,
+   "empresas": "71",
+   "subCompany": "Metropol (emp 71)",
+   "disabled": false
+  },
+  "367": {
+   "code": "367",
+   "desc": "275",
+   "company": "linea7",
+   "ent": "160",
+   "emp": "230",
+   "locs": [
+    "BERISSO",
+    "ENSENADA",
+    "LA PLATA",
+    "LISANDRO OLMOS"
+   ],
+   "localidad": "BERISSO",
+   "app": 0,
+   "empresas": "230",
+   "disabled": false
+  },
+  "201": {
+   "code": "201",
+   "desc": "276",
+   "company": "metropol",
+   "ent": "25",
+   "emp": "69",
+   "locs": [
+    "BELÉN DE ESCOBAR",
+    "LUJÁN",
+    "MATHEU",
+    "MORENO",
+    "PILAR",
+    "PILAR CENTRO",
+    "VILLA ROSA"
+   ],
+   "localidad": "BELÉN DE ESCOBAR",
+   "app": 0,
+   "empresas": "69",
+   "subCompany": "Metropol (emp 69)",
+   "disabled": false
+  },
+  "368": {
+   "code": "368",
+   "desc": "307",
+   "company": "linea7",
+   "ent": "160",
+   "emp": "230",
+   "locs": [
+    "ARANA",
+    "BERISSO",
+    "ENSENADA",
+    "LA PLATA",
+    "LISANDRO OLMOS",
+    "OLIDEN"
+   ],
+   "localidad": "ARANA",
+   "app": 0,
+   "empresas": "230",
+   "disabled": false
+  },
+  "217": {
+   "code": "217",
+   "desc": "310",
+   "company": "metropol",
+   "ent": "25",
+   "emp": "52",
+   "locs": [
+    "BILLINGHURST",
+    "CHURRUCA",
+    "EL LIBERTADOR",
+    "LOMA HERMOSA",
+    "SAN MARTÍN",
+    "VILLA BALLESTER"
+   ],
+   "localidad": "BILLINGHURST",
+   "app": 0,
+   "empresas": "52",
+   "subCompany": "Metropol (emp 52)",
+   "disabled": false
+  },
+  "148": {
+   "code": "148",
+   "desc": "414",
+   "company": "nuevedejulio",
+   "ent": "230",
+   "emp": "319",
+   "locs": [
+    "BOSQUES",
+    "CITY BELL",
+    "FLORENCIO VARELA",
+    "GONNET",
+    "GUTIÉRREZ",
+    "LA PLATA",
+    "PEREYRA",
+    "TOLOSA",
+    "VILLA ELISA"
+   ],
+   "localidad": "BOSQUES",
+   "app": 0,
+   "empresas": "319",
+   "disabled": false
+  },
+  "198": {
+   "code": "198",
+   "desc": "504",
+   "company": "metropol",
+   "ent": "25",
+   "emp": "864",
+   "locs": [
+    "BELÉN DE ESCOBAR"
+   ],
+   "localidad": "BELÉN DE ESCOBAR",
+   "app": 0,
+   "empresas": "864",
+   "subCompany": "Metropol (emp 864)",
+   "disabled": false
+  },
+  "369": {
+   "code": "369",
+   "desc": "506",
+   "company": "linea7",
+   "ent": "160",
+   "emp": "230",
+   "locs": [
+    "ENSENADA",
+    "LA PLATA",
+    "LISANDRO OLMOS"
+   ],
+   "localidad": "ENSENADA",
+   "app": 0,
+   "empresas": "230",
+   "disabled": false
+  },
+  "199": {
+   "code": "199",
+   "desc": "507",
+   "company": "metropol",
+   "ent": "25",
+   "emp": "864",
+   "locs": [
+    "BELÉN DE ESCOBAR"
+   ],
+   "localidad": "BELÉN DE ESCOBAR",
+   "app": 0,
+   "empresas": "864",
+   "subCompany": "Metropol (emp 864)",
+   "disabled": false
+  },
+  "147": {
+   "code": "147",
+   "desc": "508",
+   "company": "nuevedejulio",
+   "ent": "230",
+   "emp": "319",
+   "locs": [
+    "ABASTO",
+    "LA PLATA",
+    "LISANDRO OLMOS",
+    "SAN CARLOS"
+   ],
+   "localidad": "ABASTO",
+   "app": 0,
+   "empresas": "319",
+   "disabled": false
+  },
+  "146": {
+   "code": "146",
+   "desc": "561",
+   "company": "nuevedejulio",
+   "ent": "230",
+   "emp": "319",
+   "locs": [
+    "ABASTO",
+    "GONNET",
+    "LA PLATA",
+    "MELCHOR ROMERO",
+    "SAN CARLOS",
+    "TOLOSA"
+   ],
+   "localidad": "ABASTO",
+   "app": 0,
+   "empresas": "319",
+   "disabled": false
+  },
+  "216": {
+   "code": "216",
+   "desc": "65",
+   "company": "metropol",
+   "ent": "25",
+   "emp": "43",
+   "locs": [
+    "BUENOS AIRES"
+   ],
+   "localidad": "BUENOS AIRES",
+   "app": 0,
+   "empresas": "43",
+   "subCompany": "Metropol (emp 43)",
+   "disabled": false
+  },
+  "218": {
+   "code": "218",
+   "desc": "670",
+   "company": "metropol",
+   "ent": "25",
+   "emp": "52",
+   "locs": [
+    "BILLINGHURST",
+    "EL LIBERTADOR",
+    "JOSÉ LEÓN SUÁREZ",
+    "LOMA HERMOSA",
+    "SAN MARTÍN",
+    "VILLA BALLESTER",
+    "VILLA LYNCH",
+    "VILLA SARMIENTO"
+   ],
+   "localidad": "BILLINGHURST",
+   "app": 0,
+   "empresas": "52",
+   "subCompany": "Metropol (emp 52)",
+   "disabled": false
+  },
+  "204": {
+   "code": "204",
+   "desc": "90",
+   "company": "metropol",
+   "ent": "25",
+   "emp": "45",
+   "locs": [
+    "BUENOS AIRES"
+   ],
+   "localidad": "BUENOS AIRES",
+   "app": 0,
+   "empresas": "45",
+   "subCompany": "Micro Ómnibus Doscientos Ocho S.A. (Metropol)",
+   "disabled": false
+  },
+  "145": {
+   "code": "145",
+   "desc": "ESTE",
+   "company": "nuevedejulio",
+   "ent": "230",
+   "emp": "319",
+   "locs": [
+    "LA PLATA",
+    "VILLA ELVIRA"
+   ],
+   "localidad": "LA PLATA",
+   "app": 0,
+   "empresas": "319",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "95": {
+   "code": "95",
+   "desc": "LINEA 202",
+   "company": "unionplatense",
+   "ent": "229",
+   "emp": "449",
+   "locs": [
+    "ALTOS DE SAN LORENZO",
+    "BERISSO",
+    "ENSENADA",
+    "LA PLATA",
+    "VILLA ELVIRA"
+   ],
+   "localidad": "ALTOS DE SAN LORENZO",
+   "app": 0,
+   "empresas": "449",
+   "disabled": false
+  },
+  "130": {
+   "code": "130",
+   "desc": "LINEA 202 CARMEN-LP",
+   "company": "unionplatense",
+   "ent": "229",
+   "emp": "449",
+   "locs": [
+    "BERISSO",
+    "LA PLATA",
+    "VILLA ELVIRA"
+   ],
+   "localidad": "BERISSO",
+   "app": 0,
+   "empresas": "449",
+   "disabled": false
+  },
+  "169": {
+   "code": "169",
+   "desc": "LINEA 214",
+   "company": "unionplatense",
+   "ent": "229",
+   "emp": "449",
+   "locs": [
+    "BERISSO",
+    "LA PLATA",
+    "LOS HORNOS"
+   ],
+   "localidad": "BERISSO",
+   "app": 0,
+   "empresas": "449",
+   "disabled": false
+  },
+  "281": {
+   "code": "281",
+   "desc": "LINEA 273",
+   "company": "unionplatense",
+   "ent": "229",
+   "emp": "449",
+   "locs": [
+    "ALTOS DE SAN LORENZO",
+    "ARTURO SEGUÍ",
+    "CITY BELL",
+    "GONNET",
+    "GUTIÉRREZ",
+    "LA PLATA",
+    "PEREYRA",
+    "RINGUELET",
+    "TOLOSA",
+    "VILLA ELISA"
+   ],
+   "localidad": "ALTOS DE SAN LORENZO",
+   "app": 0,
+   "empresas": "449",
+   "disabled": false
+  },
+  "290": {
+   "code": "290",
+   "desc": "LINEA 273 S/R TOP-4",
+   "company": "unionplatense",
+   "ent": "229",
+   "emp": "449",
+   "locs": [
+    "CITY BELL",
+    "GONNET",
+    "LA PLATA",
+    "TOLOSA",
+    "VILLA ELISA"
+   ],
+   "localidad": "CITY BELL",
+   "app": 0,
+   "empresas": "449",
+   "disabled": false
+  },
+  "1028": {
+   "code": "1028",
+   "desc": "LINEA 338 (TALP)",
+   "company": "unionplatense",
+   "ent": "229",
+   "emp": "449",
+   "locs": [
+    "BILLINGHURST",
+    "BOSQUES",
+    "BOULOGNE",
+    "CASTELAR",
+    "CITY BELL",
+    "FLORENCIO VARELA",
+    "GONNET",
+    "GUTIÉRREZ",
+    "HURLINGHAM",
+    "JOSÉ LEÓN SUÁREZ",
+    "LA PLATA",
+    "LOMA HERMOSA",
+    "LOMAS DE ZAMORA",
+    "MALVINAS ARGENTINAS",
+    "MORÓN",
+    "PABLO PODESTA",
+    "PEREYRA",
+    "QUILMES OESTE",
+    "SAN ISIDRO",
+    "TOLOSA",
+    "VILLA BALLESTER",
+    "VILLA ELISA",
+    "VILLA TESEI",
+    "WILLIAM C. MORRIS"
+   ],
+   "localidad": "BILLINGHURST",
+   "app": 0,
+   "empresas": "449",
+   "disabled": false
+  },
+  "1032": {
+   "code": "1032",
+   "desc": "LINEA 406 (TALP)",
+   "company": "unionplatense",
+   "ent": "229",
+   "emp": "449",
+   "locs": [
+    "LA PLATA",
+    "LOMAS DE ZAMORA",
+    "MALVINAS ARGENTINAS",
+    "RAMOS MEJÍA"
+   ],
+   "localidad": "LA PLATA",
+   "app": 0,
+   "empresas": "449",
+   "disabled": false
+  },
+  "282": {
+   "code": "282",
+   "desc": "LINEA 418",
+   "company": "unionplatense",
+   "ent": "229",
+   "emp": "449",
+   "locs": [
+    "BERAZATEGUI",
+    "CITY BELL",
+    "GONNET",
+    "GUILLERMO HUDSON",
+    "GUTIÉRREZ",
+    "LA PLATA",
+    "PEREYRA",
+    "PLATANOS",
+    "RANELAGH",
+    "TOLOSA",
+    "VILLA ELISA"
+   ],
+   "localidad": "BERAZATEGUI",
+   "app": 0,
+   "empresas": "449",
+   "disabled": false
+  },
+  "283": {
+   "code": "283",
+   "desc": "LINEA 518",
+   "company": "unionplatense",
+   "ent": "229",
+   "emp": "449",
+   "locs": [
+    "GONNET",
+    "LA PLATA",
+    "RINGUELET",
+    "TOLOSA",
+    "VILLA ELVIRA"
+   ],
+   "localidad": "GONNET",
+   "app": 0,
+   "empresas": "449",
+   "disabled": false
+  },
+  "284": {
+   "code": "284",
+   "desc": "LINEA 520",
+   "company": "unionplatense",
+   "ent": "229",
+   "emp": "449",
+   "locs": [
+    "BERISSO",
+    "LA PLATA",
+    "VILLA ELVIRA"
+   ],
+   "localidad": "BERISSO",
+   "app": 0,
+   "empresas": "449",
+   "disabled": false
+  },
+  "285": {
+   "code": "285",
+   "desc": "LINEA ESTE",
+   "company": "unionplatense",
+   "ent": "229",
+   "emp": "449",
+   "locs": [
+    "ENSENADA",
+    "LA PLATA",
+    "VILLA ELVIRA"
+   ],
+   "localidad": "ENSENADA",
+   "app": 0,
+   "empresas": "449",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "286": {
+   "code": "286",
+   "desc": "LINEA ESTE 45-46",
+   "company": "unionplatense",
+   "ent": "229",
+   "emp": "449",
+   "locs": [
+    "ALTOS DE SAN LORENZO",
+    "ENSENADA",
+    "LA PLATA",
+    "LOS HORNOS",
+    "SAN CARLOS",
+    "TOLOSA"
+   ],
+   "localidad": "ALTOS DE SAN LORENZO",
+   "app": 0,
+   "empresas": "449",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "287": {
+   "code": "287",
+   "desc": "LINEA NORTE",
+   "company": "unionplatense",
+   "ent": "229",
+   "emp": "449",
+   "locs": [
+    "CITY BELL",
+    "GONNET",
+    "LA PLATA",
+    "RINGUELET",
+    "TOLOSA"
+   ],
+   "localidad": "CITY BELL",
+   "app": 0,
+   "empresas": "449",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "288": {
+   "code": "288",
+   "desc": "LINEA SUR 10",
+   "company": "unionplatense",
+   "ent": "229",
+   "emp": "449",
+   "locs": [
+    "LA PLATA",
+    "LOS HORNOS",
+    "SAN CARLOS"
+   ],
+   "localidad": "LA PLATA",
+   "app": 0,
+   "empresas": "449",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "289": {
+   "code": "289",
+   "desc": "LINEA SUR 19-21",
+   "company": "unionplatense",
+   "ent": "229",
+   "emp": "449",
+   "locs": [
+    "ALTOS DE SAN LORENZO",
+    "LA PLATA"
+   ],
+   "localidad": "ALTOS DE SAN LORENZO",
+   "app": 0,
+   "empresas": "449",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "678": {
+   "code": "678",
+   "desc": "M",
+   "company": "metropol",
+   "ent": "25",
+   "emp": "71",
+   "locs": [
+    "BARADERO",
+    "BELLA VISTA",
+    "BELÉN DE ESCOBAR",
+    "BENAVIDEZ",
+    "BILLINGHURST",
+    "BOULOGNE",
+    "BUENOS AIRES",
+    "CAMPANA",
+    "CAMPO DE MAYO",
+    "CASEROS",
+    "CASTELAR",
+    "CHURRUCA",
+    "CIUDAD JARDIN LOMAS DE PALOMAR",
+    "CIUDADELA",
+    "DEL VISO",
+    "DON TORCUATO",
+    "EL LIBERTADOR",
+    "EL PALOMAR",
+    "EL TALAR",
+    "FATIMA",
+    "FLORIDA",
+    "GARIN",
+    "GENERAL PACHECO",
+    "GENERAL RODRÍGUEZ",
+    "GRAND BOURG",
+    "HAEDO",
+    "HURLINGHAM",
+    "INGENIERO MASCHWITZ",
+    "ITUZAINGÓ",
+    "JOSÉ C. PAZ",
+    "JOSÉ INGENIEROS",
+    "JOSÉ LEÓN SUÁREZ",
+    "LA PLATA",
+    "LIMA",
+    "LOMA HERMOSA",
+    "LUJÁN",
+    "MANUEL ALBERTI",
+    "MAQUINISTA SAVIO",
+    "MARCOS PAZ",
+    "MARIANO ACOSTA",
+    "MARTÍN CORONADO",
+    "MARTÍNEZ",
+    "MATHEU",
+    "MERLO",
+    "MORENO",
+    "MORÓN",
+    "MUNRO",
+    "MUÑIZ",
+    "OLIVOS",
+    "PABLO NOGUÉS",
+    "PABLO PODESTA",
+    "PEREYRA",
+    "PILAR",
+    "PILAR CENTRO",
+    "RAMOS MEJÍA",
+    "SAN ANTONIO DE PADUA",
+    "SAN FERNANDO",
+    "SAN ISIDRO",
+    "SAN MARTÍN",
+    "SAN MIGUEL",
+    "SÁENZ PEÑA",
+    "TIGRE",
+    "TORTUGUITAS",
+    "VICENTE LÓPEZ",
+    "VILLA ADELINA",
+    "VILLA BALLESTER",
+    "VILLA LYNCH",
+    "VILLA RAFFO",
+    "VILLA ROSA",
+    "VILLA SARMIENTO",
+    "VILLA TESEI",
+    "WILLIAM C. MORRIS",
+    "ZÁRATE"
+   ],
+   "localidad": "BARADERO",
+   "app": 0,
+   "empresas": "71",
+   "subCompany": "Metropol (emp 71)",
+   "disabled": true,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "141": {
+   "code": "141",
+   "desc": "OESTE",
+   "company": "nuevedejulio",
+   "ent": "230",
+   "emp": "319",
+   "locs": [
+    "ABASTO",
+    "EL PATO",
+    "GONNET",
+    "LA PLATA",
+    "LISANDRO OLMOS",
+    "LOS HORNOS",
+    "MELCHOR ROMERO",
+    "RINGUELET",
+    "SAN CARLOS",
+    "TOLOSA"
+   ],
+   "localidad": "ABASTO",
+   "app": 0,
+   "empresas": "319",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "144": {
+   "code": "144",
+   "desc": "RONDIN UNIVERSITARI",
+   "company": "nuevedejulio",
+   "ent": "230",
+   "emp": "319",
+   "locs": [
+    "LA PLATA"
+   ],
+   "localidad": "LA PLATA",
+   "app": 0,
+   "empresas": "319",
+   "disabled": true,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "796": {
+   "code": "796",
+   "desc": "UNIVERSITARIO",
+   "company": "unionplatense",
+   "ent": "229",
+   "emp": "449",
+   "locs": [
+    "LA PLATA"
+   ],
+   "localidad": "LA PLATA",
+   "app": 0,
+   "empresas": "449",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "77": {
+   "code": "77",
+   "desc": "159 1",
+   "company": "moqsa",
+   "ent": "4",
+   "emp": "191",
+   "locs": [
+    "BERAZATEGUI",
+    "BERNAL",
+    "CABA",
+    "DOCK SUD",
+    "EZPELETA",
+    "FLORENCIO VARELA",
+    "QUILMES",
+    "SARANDÍ",
+    "VILLA DOMINICO",
+    "WILDE"
+   ],
+   "localidad": "QUILMES",
+   "app": 24,
+   "empresas": "191;7",
+   "disabled": false
+  },
+  "78": {
+   "code": "78",
+   "desc": "159 2",
+   "company": "moqsa",
+   "ent": "4",
+   "emp": "191",
+   "locs": [
+    "BERAZATEGUI",
+    "BERNAL",
+    "CABA",
+    "DOCK SUD",
+    "DON BOSCO",
+    "FLORENCIO VARELA",
+    "QUILMES",
+    "SARANDÍ",
+    "VILLA DOMINICO",
+    "WILDE"
+   ],
+   "localidad": "QUILMES",
+   "app": 24,
+   "empresas": "191;7",
+   "disabled": false
+  },
+  "79": {
+   "code": "79",
+   "desc": "159 BG",
+   "company": "moqsa",
+   "ent": "4",
+   "emp": "191",
+   "locs": [
+    "BERNAL",
+    "CABA",
+    "DOCK SUD",
+    "DON BOSCO",
+    "SARANDÍ",
+    "VILLA DOMINICO",
+    "WILDE"
+   ],
+   "localidad": "QUILMES",
+   "app": 24,
+   "empresas": "191;7",
+   "disabled": false
+  },
+  "80": {
+   "code": "80",
+   "desc": "159 L AZUL",
+   "company": "moqsa",
+   "ent": "4",
+   "emp": "191",
+   "locs": [
+    "BERAZATEGUI",
+    "BERNAL",
+    "BOSQUES",
+    "CABA",
+    "DOCK SUD",
+    "EZPELETA",
+    "GUILLERMO HUDSON",
+    "GUTIÉRREZ",
+    "QUILMES",
+    "RANELAGH",
+    "SARANDÍ",
+    "SOURIGUES",
+    "VILLA DOMINICO",
+    "WILDE"
+   ],
+   "localidad": "QUILMES",
+   "app": 24,
+   "empresas": "191;7",
+   "disabled": false
+  },
+  "81": {
+   "code": "81",
+   "desc": "159 L ROJA",
+   "company": "moqsa",
+   "ent": "4",
+   "emp": "191",
+   "locs": [
+    "BERAZATEGUI",
+    "BERNAL",
+    "BOSQUES",
+    "CABA",
+    "DOCK SUD",
+    "EZPELETA",
+    "GUILLERMO HUDSON",
+    "GUTIÉRREZ",
+    "PLATANOS",
+    "QUILMES",
+    "RANELAGH",
+    "SARANDÍ",
+    "SOURIGUES",
+    "VILLA DOMINICO",
+    "WILDE"
+   ],
+   "localidad": "QUILMES",
+   "app": 24,
+   "empresas": "191;7",
+   "disabled": false
+  },
+  "82": {
+   "code": "82",
+   "desc": "219 3",
+   "company": "moqsa",
+   "ent": "4",
+   "emp": "191",
+   "locs": [
+    "BERAZATEGUI",
+    "EZPELETA",
+    "GUILLERMO HUDSON",
+    "GUTIÉRREZ",
+    "PLATANOS",
+    "QUILMES"
+   ],
+   "localidad": "QUILMES",
+   "app": 24,
+   "empresas": "191;7",
+   "disabled": false
+  },
+  "83": {
+   "code": "83",
+   "desc": "219 5",
+   "company": "moqsa",
+   "ent": "4",
+   "emp": "191",
+   "locs": [
+    "BERAZATEGUI",
+    "EZPELETA",
+    "FLORENCIO VARELA",
+    "QUILMES"
+   ],
+   "localidad": "QUILMES",
+   "app": 24,
+   "empresas": "191;7",
+   "disabled": false
+  },
+  "84": {
+   "code": "84",
+   "desc": "300",
+   "company": "moqsa",
+   "ent": "4",
+   "emp": "191",
+   "locs": [
+    "BERAZATEGUI",
+    "BOSQUES",
+    "EZPELETA",
+    "QUILMES",
+    "RANELAGH",
+    "SOURIGUES",
+    "VILLA ESPAÑA"
+   ],
+   "localidad": "QUILMES",
+   "app": 24,
+   "empresas": "191;7",
+   "disabled": false
+  },
+  "85": {
+   "code": "85",
+   "desc": "372",
+   "company": "moqsa",
+   "ent": "4",
+   "emp": "191",
+   "locs": [
+    "BERAZATEGUI",
+    "BOSQUES",
+    "EZPELETA",
+    "QUILMES",
+    "SOURIGUES"
+   ],
+   "localidad": "QUILMES",
+   "app": 24,
+   "empresas": "191;7",
+   "disabled": false
+  },
+  "86": {
+   "code": "86",
+   "desc": "584",
+   "company": "moqsa",
+   "ent": "4",
+   "emp": "191",
+   "locs": [
+    "BERAZATEGUI",
+    "BERNAL",
+    "EZPELETA",
+    "FLORENCIO VARELA",
+    "QUILMES"
+   ],
+   "localidad": "QUILMES",
+   "app": 24,
+   "empresas": "191;7",
+   "disabled": false
+  },
+  "87": {
+   "code": "87",
+   "desc": "603",
+   "company": "moqsa",
+   "ent": "4",
+   "emp": "191",
+   "locs": [
+    "BERAZATEGUI",
+    "BOSQUES",
+    "FLORENCIO VARELA",
+    "GUILLERMO HUDSON",
+    "GUTIÉRREZ",
+    "PLATANOS",
+    "RANELAGH",
+    "SOURIGUES",
+    "VILLA ESPAÑA"
+   ],
+   "localidad": "QUILMES",
+   "app": 24,
+   "empresas": "191;7",
+   "disabled": false
+  },
+  "88": {
+   "code": "88",
+   "desc": "619",
+   "company": "moqsa",
+   "ent": "4",
+   "emp": "191",
+   "locs": [
+    "BERAZATEGUI",
+    "EL PATO",
+    "FLORENCIO VARELA",
+    "GUILLERMO HUDSON",
+    "GUTIÉRREZ",
+    "PLATANOS",
+    "RANELAGH"
+   ],
+   "localidad": "QUILMES",
+   "app": 24,
+   "empresas": "191;7",
+   "disabled": false
+  },
+  "515": {
+   "code": "515",
+   "desc": "98",
+   "company": "eq",
+   "ent": "41",
+   "emp": "67",
+   "locs": [
+    "AVELLANEDA",
+    "BERAZATEGUI",
+    "BERNAL",
+    "EZPELETA",
+    "QUILMES",
+    "QUILMES OESTE",
+    "VILLA DOMINICO",
+    "VILLA ESPAÑA",
+    "WILDE"
+   ],
+   "localidad": "BUENOS AIRES",
+   "app": 0,
+   "empresas": "67",
+   "disabled": false
+  },
+  "89": {
+   "code": "89",
+   "desc": "SSBEGUI",
+   "company": "moqsa",
+   "ent": "4",
+   "emp": "191",
+   "locs": [
+    "BERAZATEGUI",
+    "CABA",
+    "EZPELETA",
+    "QUILMES"
+   ],
+   "localidad": "QUILMES",
+   "app": 24,
+   "empresas": "191;7",
+   "disabled": false
+  },
+  "90": {
+   "code": "90",
+   "desc": "SSHUDSON",
+   "company": "moqsa",
+   "ent": "4",
+   "emp": "191",
+   "locs": [
+    "BERAZATEGUI",
+    "CABA",
+    "GUILLERMO HUDSON",
+    "PLATANOS"
+   ],
+   "localidad": "QUILMES",
+   "app": 24,
+   "empresas": "191;7",
+   "disabled": false
+  },
+  "91": {
+   "code": "91",
+   "desc": "SSMARITIMO",
+   "company": "moqsa",
+   "ent": "4",
+   "emp": "191",
+   "locs": [
+    "BERAZATEGUI",
+    "BERNAL",
+    "BOSQUES",
+    "CABA",
+    "DON BOSCO",
+    "EZPELETA",
+    "GUILLERMO HUDSON",
+    "GUTIÉRREZ",
+    "QUILMES",
+    "SOURIGUES",
+    "WILDE"
+   ],
+   "localidad": "QUILMES",
+   "app": 24,
+   "empresas": "191;7",
+   "disabled": false
+  },
+  "92": {
+   "code": "92",
+   "desc": "SSURQUIZA",
+   "company": "moqsa",
+   "ent": "4",
+   "emp": "191",
+   "locs": [
+    "BERNAL",
+    "CABA",
+    "DON BOSCO",
+    "QUILMES",
+    "VILLA DOMINICO",
+    "WILDE"
+   ],
+   "localidad": "QUILMES",
+   "app": 24,
+   "empresas": "191;7",
+   "disabled": false
+  },
+  "340": {
+   "code": "340",
+   "desc": "LINEA 85",
+   "company": "saes",
+   "ent": "13",
+   "emp": "21",
+   "locs": [
+    "BERNAL",
+    "CIUDADELA",
+    "FLORES",
+    "GERLI",
+    "POMPEYA",
+    "QUILMES",
+    "VALENTÍN ALSINA",
+    "WILDE"
+   ],
+   "localidad": "BUENOS AIRES",
+   "app": 0,
+   "empresas": "21",
+   "disabled": false
+  },
+  "362": {
+   "code": "362",
+   "desc": "500 VERDE",
+   "company": "tubus",
+   "ent": "399",
+   "emp": "856",
+   "locs": [
+    "OLAVARRÍA"
+   ],
+   "localidad": "OLAVARRÍA",
+   "app": 0,
+   "empresas": "856",
+   "disabled": false
+  },
+  "361": {
+   "code": "361",
+   "desc": "501 BLANCA",
+   "company": "tubus",
+   "ent": "399",
+   "emp": "856",
+   "locs": [
+    "OLAVARRÍA"
+   ],
+   "localidad": "OLAVARRÍA",
+   "app": 0,
+   "empresas": "856",
+   "disabled": false
+  },
+  "363": {
+   "code": "363",
+   "desc": "502 AMARILLA",
+   "company": "tubus",
+   "ent": "399",
+   "emp": "856",
+   "locs": [
+    "OLAVARRÍA"
+   ],
+   "localidad": "OLAVARRÍA",
+   "app": 0,
+   "empresas": "856",
+   "disabled": false
+  },
+  "364": {
+   "code": "364",
+   "desc": "503 ROJA",
+   "company": "tubus",
+   "ent": "399",
+   "emp": "856",
+   "locs": [
+    "OLAVARRÍA"
+   ],
+   "localidad": "OLAVARRÍA",
+   "app": 0,
+   "empresas": "856",
+   "disabled": false
+  },
+  "365": {
+   "code": "365",
+   "desc": "504 NARANJA",
+   "company": "tubus",
+   "ent": "399",
+   "emp": "856",
+   "locs": [
+    "OLAVARRÍA"
+   ],
+   "localidad": "OLAVARRÍA",
+   "app": 0,
+   "empresas": "856",
+   "disabled": false
+  },
+  "366": {
+   "code": "366",
+   "desc": "505 AZUL",
+   "company": "tubus",
+   "ent": "399",
+   "emp": "856",
+   "locs": [
+    "OLAVARRÍA"
+   ],
+   "localidad": "OLAVARRÍA",
+   "app": 0,
+   "empresas": "856",
+   "disabled": false
+  },
+  "1034": {
+   "code": "1034",
+   "desc": "501",
+   "company": "autobusesbsas",
+   "ent": "121",
+   "emp": "1029",
+   "locs": [
+    "AZUL"
+   ],
+   "localidad": "AZUL",
+   "app": 0,
+   "empresas": "1029",
+   "disabled": false
+  },
+  "1035": {
+   "code": "1035",
+   "desc": "502",
+   "company": "autobusesbsas",
+   "ent": "121",
+   "emp": "1029",
+   "locs": [
+    "AZUL"
+   ],
+   "localidad": "AZUL",
+   "app": 0,
+   "empresas": "1029",
+   "disabled": false
+  },
+  "1081": {
+   "code": "1081",
+   "desc": "502 B",
+   "company": "autobusesbsas",
+   "ent": "121",
+   "emp": "1029",
+   "locs": [
+    "AZUL"
+   ],
+   "localidad": "AZUL",
+   "app": 0,
+   "empresas": "1029",
+   "disabled": false
+  },
+  "1087": {
+   "code": "1087",
+   "desc": "503 CACHARI",
+   "company": "autobusesbsas",
+   "ent": "121",
+   "emp": "1029",
+   "locs": [
+    "AZUL"
+   ],
+   "localidad": "AZUL",
+   "app": 0,
+   "empresas": "1029",
+   "disabled": false
+  },
+  "1088": {
+   "code": "1088",
+   "desc": "503CHILLAR",
+   "company": "autobusesbsas",
+   "ent": "121",
+   "emp": "1029",
+   "locs": [
+    "AZUL"
+   ],
+   "localidad": "AZUL",
+   "app": 0,
+   "empresas": "1029",
+   "disabled": false
+  },
+  "1052": {
+   "code": "1052",
+   "desc": "064",
+   "company": "e627-m1046",
+   "ent": "627",
+   "emp": "1046",
+   "locs": [
+    "CABA"
+   ],
+   "localidad": "CABA",
+   "app": 0,
+   "empresas": "1046",
+   "disabled": false
+  },
+  "956": {
+   "code": "956",
+   "desc": "133",
+   "company": "e97-m269",
+   "ent": "97",
+   "emp": "269",
+   "locs": [
+    "BUENOS AIRES",
+    "CABA"
+   ],
+   "localidad": "BUENOS AIRES",
+   "app": 0,
+   "empresas": "269",
+   "disabled": false
+  },
+  "957": {
+   "code": "957",
+   "desc": "140",
+   "company": "e97-m269",
+   "ent": "97",
+   "emp": "269",
+   "locs": [
+    "BOULOGNE",
+    "BUENOS AIRES",
+    "CABA"
+   ],
+   "localidad": "BOULOGNE",
+   "app": 0,
+   "empresas": "269",
+   "disabled": false
+  },
+  "681": {
+   "code": "681",
+   "desc": "148",
+   "company": "e369-m752",
+   "ent": "369",
+   "emp": "752",
+   "locs": [
+    "FLORENCIO VARELA"
+   ],
+   "localidad": "FLORENCIO VARELA",
+   "app": 0,
+   "empresas": "752",
+   "disabled": true
+  },
+  "606": {
+   "code": "606",
+   "desc": "152",
+   "company": "e81-m141",
+   "ent": "81",
+   "emp": "141",
+   "locs": [
+    "CABA",
+    "OLIVOS",
+    "VICENTE LÓPEZ"
+   ],
+   "localidad": "CABA",
+   "app": 0,
+   "empresas": "141",
+   "disabled": false
+  },
+  "958": {
+   "code": "958",
+   "desc": "153",
+   "company": "e97-m269",
+   "ent": "97",
+   "emp": "269",
+   "locs": [
+    "BUENOS AIRES",
+    "CASTELAR",
+    "ITUZAINGÓ",
+    "LIBERTAD",
+    "MERLO",
+    "MORÓN"
+   ],
+   "localidad": "BUENOS AIRES",
+   "app": 0,
+   "empresas": "269",
+   "disabled": false
+  },
+  "959": {
+   "code": "959",
+   "desc": "184",
+   "company": "e97-m269",
+   "ent": "97",
+   "emp": "269",
+   "locs": [
+    "BOULOGNE",
+    "BUENOS AIRES",
+    "CABA"
+   ],
+   "localidad": "BOULOGNE",
+   "app": 0,
+   "empresas": "269",
+   "disabled": false
+  },
+  "960": {
+   "code": "960",
+   "desc": "19",
+   "company": "e97-m269",
+   "ent": "97",
+   "emp": "269",
+   "locs": [
+    "BOULOGNE",
+    "BUENOS AIRES",
+    "CABA",
+    "MUNRO",
+    "VICENTE LÓPEZ"
+   ],
+   "localidad": "BOULOGNE",
+   "app": 0,
+   "empresas": "269",
+   "disabled": false
+  },
+  "961": {
+   "code": "961",
+   "desc": "253",
+   "company": "e97-m269",
+   "ent": "97",
+   "emp": "269",
+   "locs": [
+    "CASTELAR",
+    "ITUZAINGÓ",
+    "LIBERTAD",
+    "MERLO",
+    "MORÓN"
+   ],
+   "localidad": "CASTELAR",
+   "app": 0,
+   "empresas": "269",
+   "disabled": false
+  },
+  "962": {
+   "code": "962",
+   "desc": "321",
+   "company": "e97-m269",
+   "ent": "97",
+   "emp": "269",
+   "locs": [
+    "CASTELAR",
+    "ITUZAINGÓ",
+    "LIBERTAD",
+    "MERLO"
+   ],
+   "localidad": "CASTELAR",
+   "app": 0,
+   "empresas": "269",
+   "disabled": false
+  },
+  "682": {
+   "code": "682",
+   "desc": "502",
+   "company": "e369-m752",
+   "ent": "369",
+   "emp": "752",
+   "locs": [
+    "BUENOS AIRES",
+    "CABA"
+   ],
+   "localidad": "BUENOS AIRES",
+   "app": 0,
+   "empresas": "752",
+   "disabled": true
+  },
+  "205": {
+   "code": "205",
+   "desc": "136",
+   "company": "metropol",
+   "ent": "25",
+   "emp": "221",
+   "locs": [
+    "BELLA VISTA",
+    "BUENOS AIRES",
+    "CASTELAR",
+    "CIUDADELA",
+    "HAEDO",
+    "ITUZAINGÓ",
+    "MARCOS PAZ",
+    "MARIANO ACOSTA",
+    "MERLO",
+    "MORÓN",
+    "RAMOS MEJÍA",
+    "SAN ANTONIO DE PADUA",
+    "VILLA SARMIENTO"
+   ],
+   "localidad": "BELLA VISTA",
+   "app": 0,
+   "empresas": "221",
+   "subCompany": "Sargento Cabral S.A.T. (Metropol)",
+   "disabled": false
+  },
+  "206": {
+   "code": "206",
+   "desc": "163",
+   "company": "metropol",
+   "ent": "25",
+   "emp": "221",
+   "locs": [
+    "BELLA VISTA",
+    "BUENOS AIRES",
+    "CASTELAR",
+    "CIUDADELA",
+    "HAEDO",
+    "HURLINGHAM",
+    "ITUZAINGÓ",
+    "MORÓN",
+    "MUÑIZ",
+    "RAMOS MEJÍA",
+    "SAN MIGUEL",
+    "VILLA TESEI",
+    "WILLIAM C. MORRIS"
+   ],
+   "localidad": "BELLA VISTA",
+   "app": 0,
+   "empresas": "221",
+   "subCompany": "Sargento Cabral S.A.T. (Metropol)",
+   "disabled": false
+  },
+  "208": {
+   "code": "208",
+   "desc": "176",
+   "company": "metropol",
+   "ent": "25",
+   "emp": "261",
+   "locs": [
+    "BELLA VISTA",
+    "BELÉN DE ESCOBAR",
+    "BILLINGHURST",
+    "BUENOS AIRES",
+    "CAMPO DE MAYO",
+    "DEL VISO",
+    "FATIMA",
+    "GRAND BOURG",
+    "JOSÉ C. PAZ",
+    "LOMA HERMOSA",
+    "MANUEL ALBERTI",
+    "MAQUINISTA SAVIO",
+    "MUÑIZ",
+    "PILAR",
+    "PILAR CENTRO",
+    "SAN MARTÍN",
+    "SAN MIGUEL",
+    "TORTUGUITAS",
+    "VILLA LYNCH"
+   ],
+   "localidad": "BELLA VISTA",
+   "app": 0,
+   "empresas": "261",
+   "subCompany": "Metropol (emp 261)",
+   "disabled": false
+  },
+  "219": {
+   "code": "219",
+   "desc": "182",
+   "company": "metropol",
+   "ent": "25",
+   "emp": "81",
+   "locs": [
+    "BELLA VISTA",
+    "BUENOS AIRES",
+    "CAMPO DE MAYO",
+    "CIUDAD JARDIN LOMAS DE PALOMAR",
+    "CIUDADELA",
+    "EL PALOMAR",
+    "HAEDO",
+    "HURLINGHAM",
+    "JOSÉ C. PAZ",
+    "MUÑIZ",
+    "RAMOS MEJÍA",
+    "SAN MIGUEL",
+    "TORTUGUITAS",
+    "VILLA SARMIENTO",
+    "WILLIAM C. MORRIS"
+   ],
+   "localidad": "BELLA VISTA",
+   "app": 0,
+   "empresas": "81",
+   "subCompany": "Metropol (emp 81)",
+   "disabled": false
+  },
+  "209": {
+   "code": "209",
+   "desc": "194",
+   "company": "metropol",
+   "ent": "25",
+   "emp": "79",
+   "locs": [
+    "BARADERO",
+    "BELÉN DE ESCOBAR",
+    "BENAVIDEZ",
+    "BOULOGNE",
+    "BUENOS AIRES",
+    "CAMPANA",
+    "DON TORCUATO",
+    "EL TALAR",
+    "GARIN",
+    "GENERAL PACHECO",
+    "INGENIERO MASCHWITZ",
+    "LIMA",
+    "MAQUINISTA SAVIO",
+    "MATHEU",
+    "MUNRO",
+    "OLIVOS",
+    "TIGRE",
+    "VILLA ADELINA",
+    "ZÁRATE"
+   ],
+   "localidad": "BARADERO",
+   "app": 0,
+   "empresas": "79",
+   "subCompany": "La Nueva Metropol (Metropol)",
+   "disabled": false
+  },
+  "236": {
+   "code": "236",
+   "desc": "228",
+   "company": "metropol",
+   "ent": "25",
+   "emp": "79",
+   "locs": [
+    "BARADERO",
+    "BELÉN DE ESCOBAR",
+    "BOULOGNE",
+    "BUENOS AIRES",
+    "CAMPANA",
+    "DON TORCUATO",
+    "EL TALAR",
+    "GENERAL PACHECO",
+    "MUNRO",
+    "OLIVOS",
+    "VICENTE LÓPEZ",
+    "VILLA ADELINA",
+    "ZÁRATE"
+   ],
+   "localidad": "BARADERO",
+   "app": 0,
+   "empresas": "79",
+   "subCompany": "La Nueva Metropol (Metropol)",
+   "disabled": false
+  },
+  "237": {
+   "code": "237",
+   "desc": "228 ARIEL",
+   "company": "metropol",
+   "ent": "25",
+   "emp": "79",
+   "locs": [
+    "BUENOS AIRES",
+    "CAMPANA",
+    "LIMA",
+    "ZÁRATE"
+   ],
+   "localidad": "BUENOS AIRES",
+   "app": 0,
+   "empresas": "79",
+   "subCompany": "La Nueva Metropol (Metropol)",
+   "disabled": false
+  },
+  "207": {
+   "code": "207",
+   "desc": "322",
+   "company": "metropol",
+   "ent": "25",
+   "emp": "221",
+   "locs": [
+    "BELLA VISTA",
+    "BUENOS AIRES",
+    "CASTELAR",
+    "CIUDADELA",
+    "HAEDO",
+    "HURLINGHAM",
+    "ITUZAINGÓ",
+    "MARCOS PAZ",
+    "MARIANO ACOSTA",
+    "MERLO",
+    "MORÓN",
+    "MUÑIZ",
+    "RAMOS MEJÍA",
+    "SAN ANTONIO DE PADUA",
+    "SAN MIGUEL",
+    "VILLA SARMIENTO",
+    "VILLA TESEI",
+    "WILLIAM C. MORRIS"
+   ],
+   "localidad": "BELLA VISTA",
+   "app": 0,
+   "empresas": "221",
+   "subCompany": "Sargento Cabral S.A.T. (Metropol)",
+   "disabled": false
+  },
+  "220": {
+   "code": "220",
+   "desc": "741",
+   "company": "metropol",
+   "ent": "25",
+   "emp": "81",
+   "locs": [
+    "BUENOS AIRES",
+    "DEL VISO",
+    "JOSÉ C. PAZ",
+    "SAN MIGUEL",
+    "TORTUGUITAS"
+   ],
+   "localidad": "BUENOS AIRES",
+   "app": 0,
+   "empresas": "81",
+   "subCompany": "Metropol (emp 81)",
+   "disabled": false
+  },
+  "647": {
+   "code": "647",
+   "desc": "F",
+   "company": "metropol",
+   "ent": "25",
+   "emp": "79",
+   "locs": [
+    "BARADERO",
+    "BELÉN DE ESCOBAR",
+    "BENAVIDEZ",
+    "BOULOGNE",
+    "BUENOS AIRES",
+    "CAMPANA",
+    "DON TORCUATO",
+    "EL TALAR",
+    "GARIN",
+    "GENERAL PACHECO",
+    "INGENIERO MASCHWITZ",
+    "LIMA",
+    "MAQUINISTA SAVIO",
+    "MATHEU",
+    "MUNRO",
+    "OLIVOS",
+    "TIGRE",
+    "VICENTE LÓPEZ",
+    "VILLA ADELINA",
+    "ZÁRATE"
+   ],
+   "localidad": "BARADERO",
+   "app": 0,
+   "empresas": "79",
+   "subCompany": "La Nueva Metropol (Metropol)",
+   "disabled": true,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "653": {
+   "code": "653",
+   "desc": "M",
+   "company": "metropol",
+   "ent": "25",
+   "emp": "79",
+   "locs": [
+    "BARADERO",
+    "BELÉN DE ESCOBAR",
+    "BENAVIDEZ",
+    "BOULOGNE",
+    "BUENOS AIRES",
+    "CAMPANA",
+    "DON TORCUATO",
+    "EL TALAR",
+    "GARIN",
+    "GENERAL PACHECO",
+    "INGENIERO MASCHWITZ",
+    "LIMA",
+    "MAQUINISTA SAVIO",
+    "MATHEU",
+    "MUNRO",
+    "OLIVOS",
+    "TIGRE",
+    "VICENTE LÓPEZ",
+    "VILLA ADELINA",
+    "ZÁRATE"
+   ],
+   "localidad": "BARADERO",
+   "app": 0,
+   "empresas": "79",
+   "subCompany": "La Nueva Metropol (Metropol)",
+   "disabled": true,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "716": {
+   "code": "716",
+   "desc": "SIDERCA",
+   "company": "metropol",
+   "ent": "25",
+   "emp": "959",
+   "locs": [
+    "BUENOS AIRES",
+    "CAMPANA"
+   ],
+   "localidad": "BUENOS AIRES",
+   "app": 0,
+   "empresas": "959",
+   "subCompany": "Metropol (emp 959)",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "1070": {
+   "code": "1070",
+   "desc": "541",
+   "company": "e628-m1045",
+   "ent": "628",
+   "emp": "1045",
+   "locs": [
+    "LOMAS DE ZAMORA"
+   ],
+   "localidad": "LOMAS DE ZAMORA",
+   "app": 0,
+   "empresas": "1045",
+   "disabled": false
+  },
+  "1071": {
+   "code": "1071",
+   "desc": "543",
+   "company": "e628-m1045",
+   "ent": "628",
+   "emp": "1045",
+   "locs": [
+    "LOMAS DE ZAMORA"
+   ],
+   "localidad": "LOMAS DE ZAMORA",
+   "app": 0,
+   "empresas": "1045",
+   "disabled": false
+  },
+  "1072": {
+   "code": "1072",
+   "desc": "544",
+   "company": "e628-m1045",
+   "ent": "628",
+   "emp": "1045",
+   "locs": [
+    "LOMAS DE ZAMORA"
+   ],
+   "localidad": "LOMAS DE ZAMORA",
+   "app": 0,
+   "empresas": "1045",
+   "disabled": false
+  },
+  "1069": {
+   "code": "1069",
+   "desc": "549",
+   "company": "e628-m1045",
+   "ent": "628",
+   "emp": "1045",
+   "locs": [
+    "LOMAS DE ZAMORA"
+   ],
+   "localidad": "LOMAS DE ZAMORA",
+   "app": 0,
+   "empresas": "1045",
+   "disabled": false
+  },
+  "1073": {
+   "code": "1073",
+   "desc": "561",
+   "company": "e628-m1045",
+   "ent": "628",
+   "emp": "1045",
+   "locs": [
+    "LOMAS DE ZAMORA"
+   ],
+   "localidad": "LOMAS DE ZAMORA",
+   "app": 0,
+   "empresas": "1045",
+   "disabled": false
+  },
+  "1068": {
+   "code": "1068",
+   "desc": "562",
+   "company": "e628-m1045",
+   "ent": "628",
+   "emp": "1045",
+   "locs": [
+    "LOMAS DE ZAMORA"
+   ],
+   "localidad": "LOMAS DE ZAMORA",
+   "app": 0,
+   "empresas": "1045",
+   "disabled": false
+  },
+  "675": {
+   "code": "675",
+   "desc": "X",
+   "company": "e229-m318",
+   "ent": "229",
+   "emp": "318",
+   "locs": [
+    "ANGEL ECHEVERRY",
+    "LA PLATA",
+    "LISANDRO OLMOS",
+    "SAN CARLOS"
+   ],
+   "localidad": "ANGEL ECHEVERRY",
+   "app": 0,
+   "empresas": "318",
+   "disabled": true,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "674": {
+   "code": "674",
+   "desc": "X",
+   "company": "e229-m318",
+   "ent": "229",
+   "emp": "318",
+   "locs": [
+    "ANGEL ECHEVERRY",
+    "LA PLATA",
+    "LISANDRO OLMOS",
+    "SAN CARLOS"
+   ],
+   "localidad": "ANGEL ECHEVERRY",
+   "app": 0,
+   "empresas": "318",
+   "disabled": true,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "676": {
+   "code": "676",
+   "desc": "X",
+   "company": "e229-m318",
+   "ent": "229",
+   "emp": "318",
+   "locs": [
+    "LA PLATA",
+    "LISANDRO OLMOS",
+    "SAN CARLOS",
+    "VILLA ELVIRA"
+   ],
+   "localidad": "LA PLATA",
+   "app": 0,
+   "empresas": "318",
+   "disabled": true,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "673": {
+   "code": "673",
+   "desc": "X",
+   "company": "e229-m318",
+   "ent": "229",
+   "emp": "318",
+   "locs": [
+    "ANGEL ECHEVERRY",
+    "SAN CARLOS"
+   ],
+   "localidad": "ANGEL ECHEVERRY",
+   "app": 0,
+   "empresas": "318",
+   "disabled": true,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "677": {
+   "code": "677",
+   "desc": "X",
+   "company": "e229-m318",
+   "ent": "229",
+   "emp": "318",
+   "locs": [
+    "ANGEL ECHEVERRY",
+    "SAN CARLOS"
+   ],
+   "localidad": "ANGEL ECHEVERRY",
+   "app": 0,
+   "empresas": "318",
+   "disabled": true,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "1096": {
+   "code": "1096",
+   "desc": "511",
+   "company": "e121-m299",
+   "ent": "121",
+   "emp": "299",
+   "locs": [
+    "FLORENCIO VARELA"
+   ],
+   "localidad": "FLORENCIO VARELA",
+   "app": 0,
+   "empresas": "299",
+   "disabled": false
+  },
+  "1095": {
+   "code": "1095",
+   "desc": "LINEA 507",
+   "company": "e121-m299",
+   "ent": "121",
+   "emp": "299",
+   "locs": [
+    "FLORENCIO VARELA"
+   ],
+   "localidad": "FLORENCIO VARELA",
+   "app": 0,
+   "empresas": "299",
+   "disabled": false
+  },
+  "1100": {
+   "code": "1100",
+   "desc": "LINEA 511",
+   "company": "e121-m299",
+   "ent": "121",
+   "emp": "299",
+   "locs": [
+    "FLORENCIO VARELA"
+   ],
+   "localidad": "FLORENCIO VARELA",
+   "app": 0,
+   "empresas": "299",
+   "disabled": false
+  },
+  "1097": {
+   "code": "1097",
+   "desc": "LINEA 512",
+   "company": "e121-m299",
+   "ent": "121",
+   "emp": "299",
+   "locs": [
+    "FLORENCIO VARELA"
+   ],
+   "localidad": "FLORENCIO VARELA",
+   "app": 0,
+   "empresas": "299",
+   "disabled": false
+  },
+  "1101": {
+   "code": "1101",
+   "desc": "LINEA 513 RAMAL H",
+   "company": "e121-m299",
+   "ent": "121",
+   "emp": "299",
+   "locs": [
+    "FLORENCIO VARELA"
+   ],
+   "localidad": "FLORENCIO VARELA",
+   "app": 0,
+   "empresas": "299",
+   "disabled": false
+  },
+  "1098": {
+   "code": "1098",
+   "desc": "LINEA 513 RAMAL S",
+   "company": "e121-m299",
+   "ent": "121",
+   "emp": "299",
+   "locs": [
+    "FLORENCIO VARELA"
+   ],
+   "localidad": "FLORENCIO VARELA",
+   "app": 0,
+   "empresas": "299",
+   "disabled": false
+  },
+  "221": {
+   "code": "221",
+   "desc": "237",
+   "company": "metropol",
+   "ent": "25",
+   "emp": "78",
+   "locs": [
+    "CASEROS",
+    "CHURRUCA",
+    "CIUDADELA",
+    "EL LIBERTADOR",
+    "HURLINGHAM",
+    "JOSÉ INGENIEROS",
+    "JOSÉ LEÓN SUÁREZ",
+    "LOMA HERMOSA",
+    "MARTÍN CORONADO",
+    "PABLO PODESTA",
+    "SAN MARTÍN",
+    "SÁENZ PEÑA",
+    "VILLA BALLESTER",
+    "VILLA LYNCH",
+    "VILLA RAFFO",
+    "VILLA SARMIENTO",
+    "WILLIAM C. MORRIS"
+   ],
+   "localidad": "CASEROS",
+   "app": 0,
+   "empresas": "78",
+   "subCompany": "Metropol (emp 78)",
+   "disabled": false
+  },
+  "200": {
+   "code": "200",
+   "desc": "326",
+   "company": "metropol",
+   "ent": "25",
+   "emp": "76",
+   "locs": [
+    "CASEROS",
+    "CIUDAD JARDIN LOMAS DE PALOMAR",
+    "CIUDADELA",
+    "EL PALOMAR",
+    "HAEDO",
+    "JOSÉ INGENIEROS",
+    "MARTÍN CORONADO",
+    "MORÓN",
+    "PABLO PODESTA",
+    "RAMOS MEJÍA",
+    "VILLA SARMIENTO"
+   ],
+   "localidad": "CASEROS",
+   "app": 0,
+   "empresas": "76",
+   "subCompany": "Metropol (emp 76)",
+   "disabled": false
+  },
+  "202": {
+   "code": "202",
+   "desc": "327-336-392",
+   "company": "metropol",
+   "ent": "25",
+   "emp": "77",
+   "locs": [
+    "CASTELAR",
+    "GENERAL RODRÍGUEZ",
+    "ITUZAINGÓ",
+    "MERLO",
+    "MORENO",
+    "MORÓN",
+    "SAN ANTONIO DE PADUA"
+   ],
+   "localidad": "CASTELAR",
+   "app": 0,
+   "empresas": "77",
+   "subCompany": "Metropol (emp 77)",
+   "disabled": false
+  },
+  "212": {
+   "code": "212",
+   "desc": "365",
+   "company": "metropol",
+   "ent": "25",
+   "emp": "80",
+   "locs": [
+    "BOULOGNE",
+    "DON TORCUATO",
+    "EL TALAR",
+    "FLORIDA",
+    "GENERAL PACHECO",
+    "GENERAL RODRÍGUEZ",
+    "GRAND BOURG",
+    "JOSÉ C. PAZ",
+    "LUJÁN",
+    "MARTÍNEZ",
+    "MUNRO",
+    "OLIVOS",
+    "PABLO NOGUÉS",
+    "SAN FERNANDO",
+    "SAN ISIDRO",
+    "SAN MIGUEL",
+    "TIGRE",
+    "VICENTE LÓPEZ",
+    "VILLA ADELINA"
+   ],
+   "localidad": "BOULOGNE",
+   "app": 0,
+   "empresas": "80",
+   "subCompany": "Metropol (emp 80)",
+   "disabled": false
+  },
+  "714": {
+   "code": "714",
+   "desc": "M2",
+   "company": "metropol",
+   "ent": "25",
+   "emp": "80",
+   "locs": [
+    "EL TALAR",
+    "GENERAL PACHECO",
+    "GRAND BOURG",
+    "JOSÉ C. PAZ",
+    "MUNRO",
+    "SAN FERNANDO",
+    "SAN MIGUEL",
+    "TIGRE"
+   ],
+   "localidad": "EL TALAR",
+   "app": 0,
+   "empresas": "80",
+   "subCompany": "Metropol (emp 80)",
+   "disabled": true,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "294": {
+   "code": "294",
+   "desc": "204 A",
+   "company": "e75-m136",
+   "ent": "75",
+   "emp": "136",
+   "locs": [
+    "BELÉN DE ESCOBAR",
+    "GARIN",
+    "INGENIERO MASCHWITZ",
+    "MATHEU"
+   ],
+   "localidad": "BELÉN DE ESCOBAR",
+   "app": 0,
+   "empresas": "136",
+   "disabled": false
+  },
+  "302": {
+   "code": "302",
+   "desc": "204 A",
+   "company": "e156-m226",
+   "ent": "156",
+   "emp": "226",
+   "locs": [
+    "BELÉN DE ESCOBAR",
+    "BENAVIDEZ",
+    "EL TALAR",
+    "GARIN",
+    "GENERAL PACHECO",
+    "INGENIERO MASCHWITZ",
+    "MANUEL ALBERTI",
+    "MAQUINISTA SAVIO",
+    "PABLO NOGUÉS",
+    "SAN FERNANDO",
+    "TIGRE"
+   ],
+   "localidad": "BELÉN DE ESCOBAR",
+   "app": 0,
+   "empresas": "226",
+   "disabled": false
+  },
+  "295": {
+   "code": "295",
+   "desc": "228 B",
+   "company": "e75-m136",
+   "ent": "75",
+   "emp": "136",
+   "locs": [
+    "BELÉN DE ESCOBAR",
+    "GARIN",
+    "INGENIERO MASCHWITZ",
+    "MATHEU"
+   ],
+   "localidad": "BELÉN DE ESCOBAR",
+   "app": 0,
+   "empresas": "136",
+   "disabled": false
+  },
+  "303": {
+   "code": "303",
+   "desc": "228 E",
+   "company": "e156-m226",
+   "ent": "156",
+   "emp": "226",
+   "locs": [
+    "BELÉN DE ESCOBAR",
+    "BENAVIDEZ",
+    "EL TALAR",
+    "GARIN",
+    "GENERAL PACHECO",
+    "INGENIERO MASCHWITZ",
+    "MANUEL ALBERTI",
+    "MAQUINISTA SAVIO",
+    "PABLO NOGUÉS",
+    "SAN FERNANDO",
+    "TIGRE"
+   ],
+   "localidad": "BELÉN DE ESCOBAR",
+   "app": 0,
+   "empresas": "226",
+   "disabled": false
+  },
+  "304": {
+   "code": "304",
+   "desc": "341",
+   "company": "e156-m226",
+   "ent": "156",
+   "emp": "226",
+   "locs": [
+    "BELÉN DE ESCOBAR",
+    "BENAVIDEZ",
+    "EL TALAR",
+    "GARIN",
+    "GENERAL PACHECO",
+    "INGENIERO MASCHWITZ",
+    "MANUEL ALBERTI",
+    "MAQUINISTA SAVIO",
+    "PABLO NOGUÉS",
+    "SAN FERNANDO",
+    "TIGRE"
+   ],
+   "localidad": "BELÉN DE ESCOBAR",
+   "app": 0,
+   "empresas": "226",
+   "disabled": false
+  },
+  "305": {
+   "code": "305",
+   "desc": "391",
+   "company": "e156-m226",
+   "ent": "156",
+   "emp": "226",
+   "locs": [
+    "BELÉN DE ESCOBAR",
+    "BENAVIDEZ",
+    "EL TALAR",
+    "GARIN",
+    "GENERAL PACHECO",
+    "INGENIERO MASCHWITZ",
+    "MANUEL ALBERTI",
+    "MAQUINISTA SAVIO",
+    "PABLO NOGUÉS",
+    "SAN FERNANDO",
+    "TIGRE"
+   ],
+   "localidad": "BELÉN DE ESCOBAR",
+   "app": 0,
+   "empresas": "226",
+   "disabled": false
+  },
+  "296": {
+   "code": "296",
+   "desc": "430",
+   "company": "e75-m136",
+   "ent": "75",
+   "emp": "136",
+   "locs": [
+    "BELÉN DE ESCOBAR",
+    "GARIN",
+    "INGENIERO MASCHWITZ",
+    "MATHEU"
+   ],
+   "localidad": "BELÉN DE ESCOBAR",
+   "app": 0,
+   "empresas": "136",
+   "disabled": false
+  },
+  "297": {
+   "code": "297",
+   "desc": "430 HF",
+   "company": "e75-m136",
+   "ent": "75",
+   "emp": "136",
+   "locs": [
+    "BELÉN DE ESCOBAR",
+    "GARIN",
+    "INGENIERO MASCHWITZ",
+    "MATHEU"
+   ],
+   "localidad": "BELÉN DE ESCOBAR",
+   "app": 0,
+   "empresas": "136",
+   "disabled": false
+  },
+  "306": {
+   "code": "306",
+   "desc": "501",
+   "company": "e156-m226",
+   "ent": "156",
+   "emp": "226",
+   "locs": [
+    "BELÉN DE ESCOBAR",
+    "BENAVIDEZ",
+    "EL TALAR",
+    "GARIN",
+    "GENERAL PACHECO",
+    "INGENIERO MASCHWITZ",
+    "MANUEL ALBERTI",
+    "MAQUINISTA SAVIO",
+    "PABLO NOGUÉS",
+    "SAN FERNANDO",
+    "TIGRE"
+   ],
+   "localidad": "BELÉN DE ESCOBAR",
+   "app": 0,
+   "empresas": "226",
+   "disabled": false
+  },
+  "298": {
+   "code": "298",
+   "desc": "503",
+   "company": "e75-m136",
+   "ent": "75",
+   "emp": "136",
+   "locs": [
+    "BELÉN DE ESCOBAR",
+    "GARIN",
+    "INGENIERO MASCHWITZ",
+    "MATHEU"
+   ],
+   "localidad": "BELÉN DE ESCOBAR",
+   "app": 0,
+   "empresas": "136",
+   "disabled": false
+  },
+  "307": {
+   "code": "307",
+   "desc": "505",
+   "company": "e156-m226",
+   "ent": "156",
+   "emp": "226",
+   "locs": [
+    "BELÉN DE ESCOBAR",
+    "GARIN",
+    "GENERAL PACHECO",
+    "INGENIERO MASCHWITZ",
+    "MAQUINISTA SAVIO"
+   ],
+   "localidad": "BELÉN DE ESCOBAR",
+   "app": 0,
+   "empresas": "226",
+   "disabled": false
+  },
+  "308": {
+   "code": "308",
+   "desc": "508",
+   "company": "e156-m226",
+   "ent": "156",
+   "emp": "226",
+   "locs": [
+    "BELÉN DE ESCOBAR",
+    "GARIN",
+    "MANUEL ALBERTI",
+    "MAQUINISTA SAVIO"
+   ],
+   "localidad": "BELÉN DE ESCOBAR",
+   "app": 0,
+   "empresas": "226",
+   "disabled": false
+  },
+  "299": {
+   "code": "299",
+   "desc": "509",
+   "company": "e75-m136",
+   "ent": "75",
+   "emp": "136",
+   "locs": [
+    "BELÉN DE ESCOBAR",
+    "MATHEU"
+   ],
+   "localidad": "BELÉN DE ESCOBAR",
+   "app": 0,
+   "empresas": "136",
+   "disabled": false
+  },
+  "300": {
+   "code": "300",
+   "desc": "509 HF",
+   "company": "e75-m136",
+   "ent": "75",
+   "emp": "136",
+   "locs": [
+    "BELÉN DE ESCOBAR",
+    "GARIN",
+    "INGENIERO MASCHWITZ",
+    "MATHEU"
+   ],
+   "localidad": "BELÉN DE ESCOBAR",
+   "app": 0,
+   "empresas": "136",
+   "disabled": false
+  },
+  "309": {
+   "code": "309",
+   "desc": "511 Y 506",
+   "company": "e156-m226",
+   "ent": "156",
+   "emp": "226",
+   "locs": [
+    "BELÉN DE ESCOBAR",
+    "GARIN",
+    "INGENIERO MASCHWITZ",
+    "MANUEL ALBERTI",
+    "MAQUINISTA SAVIO"
+   ],
+   "localidad": "BELÉN DE ESCOBAR",
+   "app": 0,
+   "empresas": "226",
+   "disabled": false
+  },
+  "310": {
+   "code": "310",
+   "desc": "513",
+   "company": "e156-m226",
+   "ent": "156",
+   "emp": "226",
+   "locs": [
+    "BELÉN DE ESCOBAR",
+    "BENAVIDEZ",
+    "GARIN",
+    "INGENIERO MASCHWITZ",
+    "MAQUINISTA SAVIO"
+   ],
+   "localidad": "BELÉN DE ESCOBAR",
+   "app": 0,
+   "empresas": "226",
+   "disabled": false
+  },
+  "301": {
+   "code": "301",
+   "desc": "514",
+   "company": "e75-m136",
+   "ent": "75",
+   "emp": "136",
+   "locs": [
+    "BELÉN DE ESCOBAR",
+    "GARIN",
+    "INGENIERO MASCHWITZ",
+    "MATHEU"
+   ],
+   "localidad": "BELÉN DE ESCOBAR",
+   "app": 0,
+   "empresas": "136",
+   "disabled": false
+  },
+  "311": {
+   "code": "311",
+   "desc": "720",
+   "company": "e156-m226",
+   "ent": "156",
+   "emp": "226",
+   "locs": [
+    "BENAVIDEZ",
+    "EL TALAR",
+    "GARIN",
+    "GENERAL PACHECO",
+    "SAN FERNANDO",
+    "TIGRE"
+   ],
+   "localidad": "BENAVIDEZ",
+   "app": 0,
+   "empresas": "226",
+   "disabled": false
+  },
+  "312": {
+   "code": "312",
+   "desc": "722",
+   "company": "e156-m226",
+   "ent": "156",
+   "emp": "226",
+   "locs": [
+    "BENAVIDEZ",
+    "EL TALAR",
+    "GENERAL PACHECO",
+    "SAN FERNANDO",
+    "TIGRE"
+   ],
+   "localidad": "BENAVIDEZ",
+   "app": 0,
+   "empresas": "226",
+   "disabled": false
+  },
+  "313": {
+   "code": "313",
+   "desc": "723",
+   "company": "e156-m226",
+   "ent": "156",
+   "emp": "226",
+   "locs": [
+    "BELÉN DE ESCOBAR",
+    "BENAVIDEZ",
+    "EL TALAR",
+    "GARIN",
+    "GENERAL PACHECO",
+    "INGENIERO MASCHWITZ",
+    "MANUEL ALBERTI",
+    "MAQUINISTA SAVIO",
+    "PABLO NOGUÉS",
+    "SAN FERNANDO",
+    "TIGRE"
+   ],
+   "localidad": "BELÉN DE ESCOBAR",
+   "app": 0,
+   "empresas": "226",
+   "disabled": false
+  },
+  "314": {
+   "code": "314",
+   "desc": "749",
+   "company": "e156-m226",
+   "ent": "156",
+   "emp": "226",
+   "locs": [
+    "BELÉN DE ESCOBAR",
+    "BENAVIDEZ",
+    "EL TALAR",
+    "GARIN",
+    "GENERAL PACHECO",
+    "INGENIERO MASCHWITZ",
+    "MANUEL ALBERTI",
+    "MAQUINISTA SAVIO",
+    "PABLO NOGUÉS",
+    "SAN FERNANDO",
+    "TIGRE"
+   ],
+   "localidad": "BELÉN DE ESCOBAR",
+   "app": 0,
+   "empresas": "226",
+   "disabled": false
+  },
+  "315": {
+   "code": "315",
+   "desc": "ZARATE",
+   "company": "e156-m226",
+   "ent": "156",
+   "emp": "226",
+   "locs": [
+    "BELÉN DE ESCOBAR",
+    "BENAVIDEZ",
+    "EL TALAR",
+    "GARIN",
+    "GENERAL PACHECO",
+    "INGENIERO MASCHWITZ",
+    "MANUEL ALBERTI",
+    "MAQUINISTA SAVIO",
+    "PABLO NOGUÉS",
+    "SAN FERNANDO",
+    "TIGRE"
+   ],
+   "localidad": "BELÉN DE ESCOBAR",
+   "app": 0,
+   "empresas": "226",
+   "disabled": true,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "862": {
+   "code": "862",
+   "desc": "53",
+   "company": "e86-m145",
+   "ent": "86",
+   "emp": "145",
+   "locs": [
+    "BELLA VISTA",
+    "CASEROS",
+    "CHACARITA",
+    "EL PALOMAR",
+    "FLORES",
+    "HURLINGHAM",
+    "JOSÉ INGENIEROS",
+    "MUÑIZ",
+    "SAN MIGUEL",
+    "SÁENZ PEÑA",
+    "VILLA LYNCH",
+    "VILLA RAFFO"
+   ],
+   "localidad": "BELLA VISTA",
+   "app": 0,
+   "empresas": "145",
+   "disabled": false
+  },
+  "540": {
+   "code": "540",
+   "desc": "LINEA 328",
+   "company": "e106-m163",
+   "ent": "106",
+   "emp": "163",
+   "locs": [
+    "CASEROS",
+    "LOMA HERMOSA",
+    "SAN MARTÍN"
+   ],
+   "localidad": "CASEROS",
+   "app": 0,
+   "empresas": "163",
+   "disabled": false
+  },
+  "215": {
+   "code": "215",
+   "desc": "510 P",
+   "company": "metropol",
+   "ent": "25",
+   "emp": "262",
+   "locs": [
+    "DEL VISO",
+    "FATIMA",
+    "MANUEL ALBERTI",
+    "PILAR",
+    "PILAR CENTRO",
+    "VILLA ROSA"
+   ],
+   "localidad": "DEL VISO",
+   "app": 0,
+   "empresas": "262",
+   "subCompany": "Metropol (emp 262)",
+   "disabled": false
+  },
+  "633": {
+   "code": "633",
+   "desc": "L500 R-1",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false
+  },
+  "623": {
+   "code": "623",
+   "desc": "L500 R-10",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "GENERAL RODRÍGUEZ",
+    "MORENO"
+   ],
+   "localidad": "GENERAL RODRÍGUEZ",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false
+  },
+  "627": {
+   "code": "627",
+   "desc": "L500 R-11",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false
+  },
+  "621": {
+   "code": "621",
+   "desc": "L500 R-12",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false
+  },
+  "625": {
+   "code": "625",
+   "desc": "L500 R-13",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false
+  },
+  "630": {
+   "code": "630",
+   "desc": "L500 R-14",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false
+  },
+  "624": {
+   "code": "624",
+   "desc": "L500 R-15",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false
+  },
+  "636": {
+   "code": "636",
+   "desc": "L500 R-18",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "GENERAL RODRÍGUEZ",
+    "MORENO"
+   ],
+   "localidad": "GENERAL RODRÍGUEZ",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false
+  },
+  "629": {
+   "code": "629",
+   "desc": "L500 R-2",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "GENERAL RODRÍGUEZ",
+    "MORENO"
+   ],
+   "localidad": "GENERAL RODRÍGUEZ",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false
+  },
+  "628": {
+   "code": "628",
+   "desc": "L500 R-3",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false
+  },
+  "634": {
+   "code": "634",
+   "desc": "L500 R-4",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "GENERAL RODRÍGUEZ",
+    "MORENO"
+   ],
+   "localidad": "GENERAL RODRÍGUEZ",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false
+  },
+  "631": {
+   "code": "631",
+   "desc": "L500 R-5",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false
+  },
+  "622": {
+   "code": "622",
+   "desc": "L500 R-6",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false
+  },
+  "626": {
+   "code": "626",
+   "desc": "L500 R-7",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false
+  },
+  "632": {
+   "code": "632",
+   "desc": "L500 R-9",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false
+  },
+  "635": {
+   "code": "635",
+   "desc": "L500-R16",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false
+  },
+  "590": {
+   "code": "590",
+   "desc": "R 32-33",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": true,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "572": {
+   "code": "572",
+   "desc": "R-01",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "ITUZAINGÓ",
+    "MORENO"
+   ],
+   "localidad": "ITUZAINGÓ",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "571": {
+   "code": "571",
+   "desc": "R-02",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MERLO",
+    "MORENO"
+   ],
+   "localidad": "MERLO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "573": {
+   "code": "573",
+   "desc": "R-03",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "574": {
+   "code": "574",
+   "desc": "R-09",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MERLO",
+    "MORENO"
+   ],
+   "localidad": "MERLO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "575": {
+   "code": "575",
+   "desc": "R-1/2",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": true,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "576": {
+   "code": "576",
+   "desc": "R-10/22/24",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": true,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "577": {
+   "code": "577",
+   "desc": "R-11/40",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "578": {
+   "code": "578",
+   "desc": "R-12",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "579": {
+   "code": "579",
+   "desc": "R-13/20",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "580": {
+   "code": "580",
+   "desc": "R-18",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "581": {
+   "code": "581",
+   "desc": "R-19",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "582": {
+   "code": "582",
+   "desc": "R-21",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "583": {
+   "code": "583",
+   "desc": "R-23",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "584": {
+   "code": "584",
+   "desc": "R-25/28",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MERLO",
+    "MORENO"
+   ],
+   "localidad": "MERLO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "585": {
+   "code": "585",
+   "desc": "R-26",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "586": {
+   "code": "586",
+   "desc": "R-27",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "587": {
+   "code": "587",
+   "desc": "R-29",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "588": {
+   "code": "588",
+   "desc": "R-30",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "589": {
+   "code": "589",
+   "desc": "R-31",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "591": {
+   "code": "591",
+   "desc": "R-34/45",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "592": {
+   "code": "592",
+   "desc": "R-36",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "593": {
+   "code": "593",
+   "desc": "R-37",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "594": {
+   "code": "594",
+   "desc": "R-38",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "595": {
+   "code": "595",
+   "desc": "R-39",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "596": {
+   "code": "596",
+   "desc": "R-4",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "597": {
+   "code": "597",
+   "desc": "R-41",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "598": {
+   "code": "598",
+   "desc": "R-42",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": true,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "599": {
+   "code": "599",
+   "desc": "R-43",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "600": {
+   "code": "600",
+   "desc": "R-44",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "601": {
+   "code": "601",
+   "desc": "R-5/15",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "602": {
+   "code": "602",
+   "desc": "R-6/16",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "603": {
+   "code": "603",
+   "desc": "R-7",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "604": {
+   "code": "604",
+   "desc": "R-8/14",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "605": {
+   "code": "605",
+   "desc": "R-9/17",
+   "company": "e42-m68",
+   "ent": "42",
+   "emp": "68",
+   "locs": [
+    "MORENO"
+   ],
+   "localidad": "MORENO",
+   "app": 0,
+   "empresas": "68",
+   "disabled": true,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "211": {
+   "code": "211",
+   "desc": "322",
+   "company": "metropol",
+   "ent": "25",
+   "emp": "222",
+   "locs": [
+    "MARCOS PAZ",
+    "MARIANO ACOSTA",
+    "MERLO"
+   ],
+   "localidad": "MARCOS PAZ",
+   "app": 0,
+   "empresas": "222",
+   "subCompany": "Metropol (emp 222)",
+   "disabled": false
+  },
+  "214": {
+   "code": "214",
+   "desc": "503",
+   "company": "metropol",
+   "ent": "25",
+   "emp": "223",
+   "locs": [
+    "LIBERTAD",
+    "MARIANO ACOSTA",
+    "MERLO"
+   ],
+   "localidad": "LIBERTAD",
+   "app": 0,
+   "empresas": "223",
+   "subCompany": "Metropol (emp 223)",
+   "disabled": false
+  },
+  "213": {
+   "code": "213",
+   "desc": "448",
+   "company": "metropol",
+   "ent": "25",
+   "emp": "263",
+   "locs": [
+    "DEL VISO",
+    "GRAND BOURG",
+    "JOSÉ C. PAZ",
+    "MALVINAS ARGENTINAS",
+    "MUÑIZ",
+    "SAN MIGUEL",
+    "TORTUGUITAS"
+   ],
+   "localidad": "DEL VISO",
+   "app": 0,
+   "empresas": "263",
+   "subCompany": "Metropol (emp 263)",
+   "disabled": false
+  },
+  "227": {
+   "code": "227",
+   "desc": "71",
+   "company": "e73-m134",
+   "ent": "73",
+   "emp": "134",
+   "locs": [
+    "CHACARITA",
+    "FLORIDA",
+    "MARTÍNEZ",
+    "MUNRO",
+    "OLIVOS",
+    "VICENTE LÓPEZ",
+    "VILLA ADELINA"
+   ],
+   "localidad": "CHACARITA",
+   "app": 0,
+   "empresas": "134",
+   "disabled": false
+  },
+  "533": {
+   "code": "533",
+   "desc": "721",
+   "company": "e71-m130",
+   "ent": "71",
+   "emp": "130",
+   "locs": [
+    "EL TALAR",
+    "GENERAL PACHECO",
+    "TIGRE"
+   ],
+   "localidad": "EL TALAR",
+   "app": 0,
+   "empresas": "130",
+   "disabled": false
+  },
+  "143": {
+   "code": "143",
+   "desc": "721",
+   "company": "e71-m130",
+   "ent": "71",
+   "emp": "130",
+   "locs": [
+    "EL TALAR",
+    "GENERAL PACHECO",
+    "TIGRE"
+   ],
+   "localidad": "EL TALAR",
+   "app": 0,
+   "empresas": "130",
+   "disabled": false
+  },
+  "1017": {
+   "code": "1017",
+   "desc": "BOSCH-HOSPITAL",
+   "company": "e605-m1021",
+   "ent": "605",
+   "emp": "1021",
+   "locs": [
+    "ESCALADA",
+    "LIMA"
+   ],
+   "localidad": "ESCALADA",
+   "app": 0,
+   "empresas": "1021",
+   "disabled": true,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "1001": {
+   "code": "1001",
+   "desc": "BOSCH-LIMA",
+   "company": "e605-m1021",
+   "ent": "605",
+   "emp": "1021",
+   "locs": [
+    "LIMA",
+    "ZÁRATE"
+   ],
+   "localidad": "LIMA",
+   "app": 0,
+   "empresas": "1021",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "999": {
+   "code": "999",
+   "desc": "BURGAR-SANATORIO",
+   "company": "e605-m1021",
+   "ent": "605",
+   "emp": "1021",
+   "locs": [
+    "ZÁRATE"
+   ],
+   "localidad": "ZÁRATE",
+   "app": 0,
+   "empresas": "1021",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "1003": {
+   "code": "1003",
+   "desc": "CEMENTERIO-FONAVI",
+   "company": "e605-m1021",
+   "ent": "605",
+   "emp": "1021",
+   "locs": [
+    "ZÁRATE"
+   ],
+   "localidad": "ZÁRATE",
+   "app": 0,
+   "empresas": "1021",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "1006": {
+   "code": "1006",
+   "desc": "LIMA KM103",
+   "company": "e605-m1021",
+   "ent": "605",
+   "emp": "1021",
+   "locs": [
+    "LIMA"
+   ],
+   "localidad": "LIMA",
+   "app": 0,
+   "empresas": "1021",
+   "disabled": true,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "1002": {
+   "code": "1002",
+   "desc": "LOS CEIBOS-ESCALADA",
+   "company": "e605-m1021",
+   "ent": "605",
+   "emp": "1021",
+   "locs": [
+    "ESCALADA",
+    "ZÁRATE"
+   ],
+   "localidad": "ESCALADA",
+   "app": 0,
+   "empresas": "1021",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "1007": {
+   "code": "1007",
+   "desc": "MALVICINO-HOSPITAL",
+   "company": "e605-m1021",
+   "ent": "605",
+   "emp": "1021",
+   "locs": [
+    "ZÁRATE"
+   ],
+   "localidad": "ZÁRATE",
+   "app": 0,
+   "empresas": "1021",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "1031": {
+   "code": "1031",
+   "desc": "NACIONAL MV",
+   "company": "e605-m1021",
+   "ent": "605",
+   "emp": "1021",
+   "locs": [
+    "ZÁRATE"
+   ],
+   "localidad": "ZÁRATE",
+   "app": 0,
+   "empresas": "1021",
+   "disabled": true,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "1004": {
+   "code": "1004",
+   "desc": "NACIONAL VN",
+   "company": "e605-m1021",
+   "ent": "605",
+   "emp": "1021",
+   "locs": [
+    "ZÁRATE"
+   ],
+   "localidad": "ZÁRATE",
+   "app": 0,
+   "empresas": "1021",
+   "disabled": true,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "1005": {
+   "code": "1005",
+   "desc": "TATU 1-2",
+   "company": "e605-m1021",
+   "ent": "605",
+   "emp": "1021",
+   "locs": [
+    "ESCALADA",
+    "ZÁRATE"
+   ],
+   "localidad": "ESCALADA",
+   "app": 0,
+   "empresas": "1021",
+   "disabled": true,
+   "lastCheck": "2026-11-30T18:56:05"
+  },
+  "1000": {
+   "code": "1000",
+   "desc": "VILLA NEGRI-METEOR",
+   "company": "e605-m1021",
+   "ent": "605",
+   "emp": "1021",
+   "locs": [
+    "ZÁRATE"
+   ],
+   "localidad": "ZÁRATE",
+   "app": 0,
+   "empresas": "1021",
+   "disabled": false,
+   "lastCheck": "2026-11-30T18:56:05"
+  }
+ }
+}

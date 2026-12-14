@@ -1,0 +1,740 @@
+{
+ "ABASTO": {
+  "lat": -34.6037283,
+  "lon": -58.4125926,
+  "display": "Abasto, Once, Balvanera, Buenos Aires, Comuna 3, Ciudad Autónoma de Buenos Aires, C1193AAF, Argentina",
+  "q": "ABASTO, Buenos Aires, Argentina"
+ },
+ "ALTOS DE SAN LORENZO": {
+  "lat": -34.9501428,
+  "lon": -57.9439268,
+  "display": "Altos de San Lorenzo, Partido de La Plata, Buenos Aires, 1909, Argentina",
+  "q": "ALTOS DE SAN LORENZO, Buenos Aires, Argentina"
+ },
+ "ANGEL ECHEVERRY": {
+  "lat": -34.6991185,
+  "lon": -58.7496897,
+  "display": "Echeverry y Ángel Rodríguez, Avenida Echeverry, Luchetti, Parque San Martín, Merlo, Partido de Merlo, Buenos Aires, B1721CNI, Argentina",
+  "q": "ANGEL ECHEVERRY, Buenos Aires, Argentina"
+ },
+ "ARANA": {
+  "lat": -35.0009419,
+  "lon": -57.8961672,
+  "display": "Eduardo Arana, Partido de La Plata, Buenos Aires, Argentina",
+  "q": "ARANA, Buenos Aires, Argentina"
+ },
+ "ARTURO SEGUÍ": {
+  "lat": -34.8859867,
+  "lon": -58.1281697,
+  "display": "Arturo Seguí, Partido de La Plata, Buenos Aires, Argentina",
+  "q": "ARTURO SEGUÍ, Buenos Aires, Argentina"
+ },
+ "AVELLANEDA": {
+  "lat": -34.6648394,
+  "lon": -58.3628061,
+  "display": "Avellaneda, Partido de Avellaneda, Buenos Aires, 1870, Argentina",
+  "q": "AVELLANEDA, Buenos Aires, Argentina"
+ },
+ "AZUL": {
+  "lat": -36.777492,
+  "lon": -59.863442,
+  "display": "Azul, Partido de Azul, Buenos Aires, B7300, Argentina",
+  "q": "AZUL, Buenos Aires, Argentina"
+ },
+ "BARADERO": {
+  "lat": -33.8120471,
+  "lon": -59.5051759,
+  "display": "Baradero, Partido de Baradero, Buenos Aires, Argentina",
+  "q": "BARADERO, Buenos Aires, Argentina"
+ },
+ "BELLA VISTA": {
+  "lat": -34.5684085,
+  "lon": -58.6894883,
+  "display": "Bella Vista, Partido de San Miguel, Buenos Aires, Argentina",
+  "q": "BELLA VISTA, Buenos Aires, Argentina"
+ },
+ "BELÉN DE ESCOBAR": {
+  "lat": -34.3453213,
+  "lon": -58.7950701,
+  "display": "Belén de Escobar, Partido de Escobar, Buenos Aires, Argentina",
+  "q": "BELÉN DE ESCOBAR, Buenos Aires, Argentina"
+ },
+ "BENAVIDEZ": {
+  "lat": -34.409311,
+  "lon": -58.68455,
+  "display": "Benavídez, Deán Funes, Benavídez, Partido de Tigre, Buenos Aires, B1621, Argentina",
+  "q": "BENAVIDEZ, Buenos Aires, Argentina"
+ },
+ "BERAZATEGUI": {
+  "lat": -34.7632677,
+  "lon": -58.2116604,
+  "display": "Berazategui, Partido de Berazategui, Buenos Aires, Argentina",
+  "q": "BERAZATEGUI, Buenos Aires, Argentina"
+ },
+ "BERISSO": {
+  "lat": -34.8688565,
+  "lon": -57.8828667,
+  "display": "Berisso, Partido de Berisso, Buenos Aires, 1923, Argentina",
+  "q": "BERISSO, Buenos Aires, Argentina"
+ },
+ "BERNAL": {
+  "lat": -34.7175436,
+  "lon": -58.3001472,
+  "display": "Bernal, Bernal Oeste, Partido de Quilmes, Buenos Aires, Argentina",
+  "q": "BERNAL, Buenos Aires, Argentina"
+ },
+ "BILLINGHURST": {
+  "lat": -34.5825891,
+  "lon": -58.4032732,
+  "display": "Billinghurst, Barrio Parque, Palermo, Buenos Aires, Comuna 14, Ciudad Autónoma de Buenos Aires, C1425CBA, Argentina",
+  "q": "BILLINGHURST, Buenos Aires, Argentina"
+ },
+ "BOSQUES": {
+  "lat": -34.819518,
+  "lon": -58.2301025,
+  "display": "Bosques, Acceso al andén 1 y 3, Bosques, Partido de Florencio Varela, Buenos Aires, 1889, Argentina",
+  "q": "BOSQUES, Buenos Aires, Argentina"
+ },
+ "BOULOGNE": {
+  "lat": -34.509026,
+  "lon": -58.5648877,
+  "display": "Boulogne Sur Mer, Comandante Luis Piedra Buena, Villa Ruedita, Santa Rita, Boulogne Sur Mer, Partido de San Isidro, Buenos Aires, B1609AWA, Argentina",
+  "q": "BOULOGNE, Buenos Aires, Argentina"
+ },
+ "BUENOS AIRES": {
+  "lat": -34.6095579,
+  "lon": -58.3887904,
+  "display": "Buenos Aires, Comuna 1, Ciudad Autónoma de Buenos Aires, Argentina",
+  "q": "Ciudad Autónoma de Buenos Aires, Argentina"
+ },
+ "CABA": {
+  "lat": -34.6048076,
+  "lon": -58.3727355,
+  "display": "Banco Central la República Argentina, 266, Reconquista, Microcentro, San Nicolás, Buenos Aires, Comuna 1, Ciudad Autónoma de Buenos Aires, C1038AAI, Argentina",
+  "q": "CABA, Buenos Aires, Argentina"
+ },
+ "CAMPANA": {
+  "lat": -34.1636631,
+  "lon": -58.9586837,
+  "display": "Campana, Partido de Campana, Buenos Aires, 2804, Argentina",
+  "q": "CAMPANA, Buenos Aires, Argentina"
+ },
+ "CAMPO DE MAYO": {
+  "lat": -34.5437873,
+  "lon": -58.6857531,
+  "display": "Campo de Mayo, Avenida Presidente Arturo Umberto Illia, Campo de Mayo, Partido de San Miguel, Buenos Aires, 1663, Argentina",
+  "q": "CAMPO DE MAYO, Buenos Aires, Argentina"
+ },
+ "CASEROS": {
+  "lat": -34.607366,
+  "lon": -58.5661311,
+  "display": "Caseros, Partido de Tres de Febrero, Buenos Aires, Argentina",
+  "q": "CASEROS, Buenos Aires, Argentina"
+ },
+ "CASTELAR": {
+  "lat": -34.6555638,
+  "lon": -58.6425128,
+  "display": "Castelar, Partido de Morón, Buenos Aires, Argentina",
+  "q": "CASTELAR, Buenos Aires, Argentina"
+ },
+ "CHACARITA": {
+  "lat": -34.5871827,
+  "lon": -58.4551513,
+  "display": "Federico Lacroze, Avenida Corrientes, Chacarita, Buenos Aires, Distrito Audiovisual, Comuna 15, Ciudad Autónoma de Buenos Aires, C1427BPG, Argentina",
+  "q": "CHACARITA, Buenos Aires, Argentina"
+ },
+ "CHURRUCA": {
+  "lat": -34.5590911,
+  "lon": -58.6208563,
+  "display": "Churruca, Partido de Tres de Febrero, Buenos Aires, 1683, Argentina",
+  "q": "CHURRUCA, Buenos Aires, Argentina"
+ },
+ "CITY BELL": {
+  "lat": -34.8657439,
+  "lon": -58.0420871,
+  "display": "City Bell, Acceso a Estacion desde Savoia, Savoia, Partido de La Plata, Buenos Aires, 1896, Argentina",
+  "q": "CITY BELL, Buenos Aires, Argentina"
+ },
+ "CIUDAD JARDIN LOMAS DE PALOMAR": {
+  "lat": -34.6043615,
+  "lon": -58.586576,
+  "display": "Club Asociación de Fomento Amigos de la Ciudad Jardín Lomas del Palomar (AFALP), 734 - De los Aromos, Ciudad Jardín Lomas del Palomar, Partido de Tres de Febrero, Buenos Aires, B1685AAD, Argentina",
+  "q": "CIUDAD JARDIN LOMAS DE PALOMAR, Buenos Aires, Argentina"
+ },
+ "CIUDADELA": {
+  "lat": -34.6399288,
+  "lon": -58.5410771,
+  "display": "Ciudadela, 201 - Avenida Maipú, Villa Liniers Este, Ciudadela, Partido de Tres de Febrero, Buenos Aires, B1702CHT, Argentina",
+  "q": "CIUDADELA, Buenos Aires, Argentina"
+ },
+ "DEL VISO": {
+  "lat": -34.4534551,
+  "lon": -58.7965583,
+  "display": "Del Viso, Luis María Gonnet, Del Viso, Partido del Pilar, Buenos Aires, B1669CKH, Argentina",
+  "q": "DEL VISO, Buenos Aires, Argentina"
+ },
+ "DOCK SUD": {
+  "lat": -34.6522029,
+  "lon": -58.3470596,
+  "display": "Dock Sud, Partido de Avellaneda, Buenos Aires, Argentina",
+  "q": "DOCK SUD, Buenos Aires, Argentina"
+ },
+ "DON BOSCO": {
+  "lat": -34.7016288,
+  "lon": -58.2963986,
+  "display": "Don Bosco, Partido de Quilmes, Buenos Aires, Argentina",
+  "q": "DON BOSCO, Buenos Aires, Argentina"
+ },
+ "DON TORCUATO": {
+  "lat": -34.4886587,
+  "lon": -58.6266492,
+  "display": "Don Torcuato, Partido de Tigre, Buenos Aires, Argentina",
+  "q": "DON TORCUATO, Buenos Aires, Argentina"
+ },
+ "EL LIBERTADOR": {
+  "lat": -34.5944659,
+  "lon": -58.5031175,
+  "display": "El Libertador, Gutenberg, Agronomía, Buenos Aires, Comuna 15, Ciudad Autónoma de Buenos Aires, C1419, Argentina",
+  "q": "EL LIBERTADOR, Buenos Aires, Argentina"
+ },
+ "EL PALOMAR": {
+  "lat": -34.6225227,
+  "lon": -58.595568,
+  "display": "El Palomar, Partido de Morón, Buenos Aires, Argentina",
+  "q": "EL PALOMAR, Buenos Aires, Argentina"
+ },
+ "EL PATO": {
+  "lat": -34.8950825,
+  "lon": -58.1815355,
+  "display": "El Pato, Partido de Berazategui, Buenos Aires, Argentina",
+  "q": "EL PATO, Buenos Aires, Argentina"
+ },
+ "EL TALAR": {
+  "lat": -34.4628185,
+  "lon": -58.6459654,
+  "display": "El Talar, O'Higgins, El Zorzal, General Pacheco, Partido de Tigre, Buenos Aires, B1617, Argentina",
+  "q": "EL TALAR, Buenos Aires, Argentina"
+ },
+ "ENSENADA": {
+  "lat": -34.8574895,
+  "lon": -57.907717,
+  "display": "Ensenada, Partido de Ensenada, Buenos Aires, B1925, Argentina",
+  "q": "ENSENADA, Buenos Aires, Argentina"
+ },
+ "ESCALADA": {
+  "lat": -34.6745335,
+  "lon": -58.4601476,
+  "display": "Escalada, Avenida General Francisco Fernández de La Cruz, Barrio Savio, Villa Lugano, Buenos Aires, Distrito del Deporte, Comuna 8, Ciudad Autónoma de Buenos Aires, C1439, Argentina",
+  "q": "ESCALADA, Buenos Aires, Argentina"
+ },
+ "EZPELETA": {
+  "lat": -34.7518471,
+  "lon": -58.2342068,
+  "display": "Ezpeleta, Avenida San Martín, Villa Sobral, Ezpeleta Este, Partido de Quilmes, Buenos Aires, B1884, Argentina",
+  "q": "EZPELETA, Buenos Aires, Argentina"
+ },
+ "FATIMA": {
+  "lat": -34.4347633,
+  "lon": -58.9899009,
+  "display": "Fátima, Partido del Pilar, Buenos Aires, Argentina",
+  "q": "FATIMA, Buenos Aires, Argentina"
+ },
+ "FLORENCIO VARELA": {
+  "lat": -34.8044384,
+  "lon": -58.2783224,
+  "display": "San Juan Bautista, Partido de Florencio Varela, Buenos Aires, Argentina",
+  "q": "FLORENCIO VARELA, Buenos Aires, Argentina"
+ },
+ "FLORES": {
+  "lat": -34.6290748,
+  "lon": -58.4634771,
+  "display": "San José de Flores, Avenida Rivadavia, Flores, Buenos Aires, Comuna 7, Ciudad Autónoma de Buenos Aires, C1406GLZ, Argentina",
+  "q": "FLORES, Buenos Aires, Argentina"
+ },
+ "FLORIDA": {
+  "lat": -34.5322058,
+  "lon": -58.4937312,
+  "display": "Florida, Partido de Vicente López, Buenos Aires, Argentina",
+  "q": "FLORIDA, Buenos Aires, Argentina"
+ },
+ "GARIN": {
+  "lat": -34.4215728,
+  "lon": -58.7366518,
+  "display": "Garín, Boulevard Presidente Perón, La Madrugada, Garín, Partido de Escobar, Buenos Aires, 1619, Argentina",
+  "q": "GARIN, Buenos Aires, Argentina"
+ },
+ "GENERAL PACHECO": {
+  "lat": -34.4537215,
+  "lon": -58.6351056,
+  "display": "General Pacheco, Partido de Tigre, Buenos Aires, Argentina",
+  "q": "GENERAL PACHECO, Buenos Aires, Argentina"
+ },
+ "GENERAL RODRÍGUEZ": {
+  "lat": -34.6082302,
+  "lon": -58.9522206,
+  "display": "General Rodríguez, Partido de General Rodríguez, Buenos Aires, B1748, Argentina",
+  "q": "GENERAL RODRÍGUEZ, Buenos Aires, Argentina"
+ },
+ "GERLI": {
+  "lat": -34.685666,
+  "lon": -58.3826877,
+  "display": "Gerli, Victoriano E. Montes, Piñeyro, Partido de Avellaneda, Buenos Aires, 1869, Argentina",
+  "q": "GERLI, Buenos Aires, Argentina"
+ },
+ "GONNET": {
+  "lat": -34.8852397,
+  "lon": -58.0238179,
+  "display": "Manuel B. Gonnet, Partido de La Plata, Buenos Aires, B1897, Argentina",
+  "q": "GONNET, Buenos Aires, Argentina"
+ },
+ "GRAND BOURG": {
+  "lat": -34.4885224,
+  "lon": -58.7265324,
+  "display": "Grand Bourg, Partido de Malvinas Argentinas, Buenos Aires, Argentina",
+  "q": "GRAND BOURG, Buenos Aires, Argentina"
+ },
+ "GUILLERMO HUDSON": {
+  "lat": -34.6797851,
+  "lon": -58.4846611,
+  "display": "Guillermo Hudson, Villa Lugano, Buenos Aires, Comuna 8, Ciudad Autónoma de Buenos Aires, C1439EAG, Argentina",
+  "q": "GUILLERMO HUDSON, Buenos Aires, Argentina"
+ },
+ "GUTIÉRREZ": {
+  "lat": -34.761279,
+  "lon": -58.2872207,
+  "display": "Gutiérrez, Quilmes Oeste, Partido de Quilmes, Buenos Aires, 1886, Argentina",
+  "q": "GUTIÉRREZ, Buenos Aires, Argentina"
+ },
+ "HAEDO": {
+  "lat": -34.6431369,
+  "lon": -58.5947185,
+  "display": "Haedo, Partido de Morón, Buenos Aires, Argentina",
+  "q": "HAEDO, Buenos Aires, Argentina"
+ },
+ "HURLINGHAM": {
+  "lat": -34.5933423,
+  "lon": -58.6378405,
+  "display": "Hurlingham, Partido de Hurlingham, Buenos Aires, Argentina",
+  "q": "HURLINGHAM, Buenos Aires, Argentina"
+ },
+ "INGENIERO MASCHWITZ": {
+  "lat": -34.3829548,
+  "lon": -58.7363667,
+  "display": "Ingeniero Maschwitz, Avenida Independencia, Ingeniero Maschwitz, Partido de Escobar, Buenos Aires, B1623, Argentina",
+  "q": "INGENIERO MASCHWITZ, Buenos Aires, Argentina"
+ },
+ "ITUZAINGÓ": {
+  "lat": -34.6583293,
+  "lon": -58.6671441,
+  "display": "Ituzaingó, Partido de Ituzaingó, Buenos Aires, Argentina",
+  "q": "ITUZAINGÓ, Buenos Aires, Argentina"
+ },
+ "JOSÉ C. PAZ": {
+  "lat": -34.511906,
+  "lon": -58.7776777,
+  "display": "José C. Paz, Partido de José C. Paz, Buenos Aires, Argentina",
+  "q": "JOSÉ C. PAZ, Buenos Aires, Argentina"
+ },
+ "JOSÉ INGENIEROS": {
+  "lat": -34.7107763,
+  "lon": -58.5372813,
+  "display": "José Ingenieros, El Sulupe, José Ingenieros, Ciudad Evita, Partido de La Matanza, Buenos Aires, 1775, Argentina",
+  "q": "JOSÉ INGENIEROS, Buenos Aires, Argentina"
+ },
+ "JOSÉ LEÓN SUÁREZ": {
+  "lat": -34.534488,
+  "lon": -58.5762177,
+  "display": "José León Suárez, 69 - Esmeralda, Chilavert, Villa Ballester Noroeste, Partido de General San Martín, Buenos Aires, B1653, Argentina",
+  "q": "JOSÉ LEÓN SUÁREZ, Buenos Aires, Argentina"
+ },
+ "LA PLATA": {
+  "lat": -34.9206797,
+  "lon": -57.9537638,
+  "display": "La Plata, Partido de La Plata, Buenos Aires, Argentina",
+  "q": "LA PLATA, Buenos Aires, Argentina"
+ },
+ "LIBERTAD": {
+  "lat": -34.7003704,
+  "lon": -58.6834869,
+  "display": "Libertad, Partido de Merlo, Buenos Aires, 1716, Argentina",
+  "q": "LIBERTAD, Buenos Aires, Argentina"
+ },
+ "LIMA": {
+  "lat": -34.6091227,
+  "lon": -58.3826462,
+  "display": "Lima, Avenida de Mayo, Monserrat, Buenos Aires, Comuna 1, Ciudad Autónoma de Buenos Aires, C1085ABB, Argentina",
+  "q": "LIMA, Buenos Aires, Argentina"
+ },
+ "LISANDRO OLMOS": {
+  "lat": -34.9952551,
+  "lon": -58.046071,
+  "display": "Lisandro Olmos, Partido de La Plata, Buenos Aires, B1901CSP, Argentina",
+  "q": "LISANDRO OLMOS, Buenos Aires, Argentina"
+ },
+ "LOMA HERMOSA": {
+  "lat": -34.5693506,
+  "lon": -58.6015817,
+  "display": "Loma Hermosa, Partido de Tres de Febrero, Buenos Aires, Argentina",
+  "q": "LOMA HERMOSA, Buenos Aires, Argentina"
+ },
+ "LOMAS DE ZAMORA": {
+  "lat": -34.7572582,
+  "lon": -58.4026638,
+  "display": "Lomas de Zamora, Partido de Lomas de Zamora, Buenos Aires, Argentina",
+  "q": "LOMAS DE ZAMORA, Buenos Aires, Argentina"
+ },
+ "LOS HORNOS": {
+  "lat": -34.9544461,
+  "lon": -57.9656981,
+  "display": "Los Hornos, Partido de La Plata, Buenos Aires, B1910, Argentina",
+  "q": "LOS HORNOS, Buenos Aires, Argentina"
+ },
+ "LUJÁN": {
+  "lat": -34.5661734,
+  "lon": -59.1152598,
+  "display": "Luján, Partido de Luján, Buenos Aires, 6700, Argentina",
+  "q": "LUJÁN, Buenos Aires, Argentina"
+ },
+ "MALVINAS ARGENTINAS": {
+  "lat": -34.8187342,
+  "lon": -58.4240051,
+  "display": "Malvinas Argentinas, Partido de Almirante Brown, Buenos Aires, Argentina",
+  "q": "MALVINAS ARGENTINAS, Buenos Aires, Argentina"
+ },
+ "MANUEL ALBERTI": {
+  "lat": -34.4628292,
+  "lon": -58.7756205,
+  "display": "Manuel Alberti, Santa Inés, Manuel Alberti, Partido del Pilar, Buenos Aires, B1664, Argentina",
+  "q": "MANUEL ALBERTI, Buenos Aires, Argentina"
+ },
+ "MAQUINISTA SAVIO": {
+  "lat": -34.4068549,
+  "lon": -58.7720164,
+  "display": "Maquinista Savio, Juan Beliera, Ovejero, Maquinista Savio, Partido de Escobar, Buenos Aires, 1620, Argentina",
+  "q": "MAQUINISTA SAVIO, Buenos Aires, Argentina"
+ },
+ "MARCOS PAZ": {
+  "lat": -34.7865089,
+  "lon": -58.8296815,
+  "display": "Marcos Paz (Belgrano), Viena, La Trocha, Martín Fierro, Marcos Paz, Partido de Marcos Paz, Buenos Aires, 1727, Argentina",
+  "q": "MARCOS PAZ, Buenos Aires, Argentina"
+ },
+ "MARIANO ACOSTA": {
+  "lat": -34.7236216,
+  "lon": -58.7922836,
+  "display": "Mariano Acosta, Partido de Merlo, Buenos Aires, Argentina",
+  "q": "MARIANO ACOSTA, Buenos Aires, Argentina"
+ },
+ "MARTÍN CORONADO": {
+  "lat": -34.5889657,
+  "lon": -58.5906699,
+  "display": "Martín Coronado, Diagonal 81 - Nahuel Huapi, Martín Coronado, Partido de Tres de Febrero, Buenos Aires, B1683AEV, Argentina",
+  "q": "MARTÍN CORONADO, Buenos Aires, Argentina"
+ },
+ "MARTÍNEZ": {
+  "lat": -34.4939666,
+  "lon": -58.510352,
+  "display": "Martínez, Partido de San Isidro, Buenos Aires, Argentina",
+  "q": "MARTÍNEZ, Buenos Aires, Argentina"
+ },
+ "MATHEU": {
+  "lat": -34.3828026,
+  "lon": -58.8297517,
+  "display": "Matheu, Avenida Domingo Nazarre, Matheu Centro, Matheu, Partido de Escobar, Buenos Aires, B1627EIJ, Argentina",
+  "q": "MATHEU, Buenos Aires, Argentina"
+ },
+ "MELCHOR ROMERO": {
+  "lat": -34.9523003,
+  "lon": -58.0509356,
+  "display": "Melchor Romero, Partido de La Plata, Buenos Aires, 1903, Argentina",
+  "q": "MELCHOR ROMERO, Buenos Aires, Argentina"
+ },
+ "MERLO": {
+  "lat": -34.6604988,
+  "lon": -58.7321695,
+  "display": "Merlo, Partido de Merlo, Buenos Aires, Argentina",
+  "q": "MERLO, Buenos Aires, Argentina"
+ },
+ "MORENO": {
+  "lat": -34.6396556,
+  "lon": -58.7898326,
+  "display": "Moreno, Partido de Moreno, Buenos Aires, Argentina",
+  "q": "MORENO, Buenos Aires, Argentina"
+ },
+ "MORÓN": {
+  "lat": -34.6510527,
+  "lon": -58.6217416,
+  "display": "Morón, Partido de Morón, Buenos Aires, Argentina",
+  "q": "MORÓN, Buenos Aires, Argentina"
+ },
+ "MUNRO": {
+  "lat": -34.5296066,
+  "lon": -58.5220231,
+  "display": "Munro, Partido de Vicente López, Buenos Aires, Argentina",
+  "q": "MUNRO, Buenos Aires, Argentina"
+ },
+ "MUÑIZ": {
+  "lat": -34.5550359,
+  "lon": -58.7065136,
+  "display": "Muñiz, Partido de San Miguel, Buenos Aires, Argentina",
+  "q": "MUÑIZ, Buenos Aires, Argentina"
+ },
+ "OLAVARRÍA": {
+  "lat": -36.8938752,
+  "lon": -60.3231676,
+  "display": "Olavarría, Partido de Olavarría, Buenos Aires, B7400, Argentina",
+  "q": "OLAVARRÍA, Buenos Aires, Argentina"
+ },
+ "OLIDEN": {
+  "lat": -35.1843158,
+  "lon": -57.9486525,
+  "display": "Oliden, Partido de Brandsen, Buenos Aires, Argentina",
+  "q": "OLIDEN, Buenos Aires, Argentina"
+ },
+ "OLIVOS": {
+  "lat": -34.5110708,
+  "lon": -58.4901197,
+  "display": "Olivos, Partido de Vicente López, Buenos Aires, Argentina",
+  "q": "OLIVOS, Buenos Aires, Argentina"
+ },
+ "PABLO NOGUÉS": {
+  "lat": -34.4793139,
+  "lon": -58.6989198,
+  "display": "Pablo Nogués, Partido de Malvinas Argentinas, Buenos Aires, Argentina",
+  "q": "PABLO NOGUÉS, Buenos Aires, Argentina"
+ },
+ "PABLO PODESTA": {
+  "lat": -34.5797581,
+  "lon": -58.6097322,
+  "display": "Pablo Podestá, Partido de Tres de Febrero, Buenos Aires, Argentina",
+  "q": "PABLO PODESTA, Buenos Aires, Argentina"
+ },
+ "PEREYRA": {
+  "lat": -34.8365756,
+  "lon": -58.0946302,
+  "display": "Pereyra, Calle 403, Pereyra, Partido de Berazategui, Buenos Aires, B1894AAR, Argentina",
+  "q": "PEREYRA, Buenos Aires, Argentina"
+ },
+ "PILAR": {
+  "lat": -34.4570918,
+  "lon": -58.9141609,
+  "display": "Pilar, Partido del Pilar, Buenos Aires, Argentina",
+  "q": "PILAR, Buenos Aires, Argentina"
+ },
+ "PILAR CENTRO": {
+  "lat": -37.5473942,
+  "lon": -62.7684113,
+  "display": "Pilar, Mar del Plata, Centro, Puan, Cuartel I, Partido de Puan, Buenos Aires, B8180, Argentina",
+  "q": "PILAR CENTRO, Buenos Aires, Argentina"
+ },
+ "PLATANOS": {
+  "lat": -34.7823275,
+  "lon": -58.170802,
+  "display": "Plátanos, Diagonal Lisandro de la Torre, Plátanos, Partido de Berazategui, Buenos Aires, 1885, Argentina",
+  "q": "PLATANOS, Buenos Aires, Argentina"
+ },
+ "POMPEYA": {
+  "lat": -36.2114078,
+  "lon": -61.0963825,
+  "display": "Pompeya, San Carlos de Bolívar, Partido de Bolívar, Buenos Aires, Argentina",
+  "q": "POMPEYA, Buenos Aires, Argentina"
+ },
+ "QUILMES": {
+  "lat": -34.7257054,
+  "lon": -58.2630762,
+  "display": "Quilmes, Partido de Quilmes, Buenos Aires, Argentina",
+  "q": "QUILMES, Buenos Aires, Argentina"
+ },
+ "QUILMES OESTE": {
+  "lat": -34.7461418,
+  "lon": -58.287826,
+  "display": "Quilmes Oeste, Partido de Quilmes, Buenos Aires, Argentina",
+  "q": "QUILMES OESTE, Buenos Aires, Argentina"
+ },
+ "RAMOS MEJÍA": {
+  "lat": -34.6481661,
+  "lon": -58.5622869,
+  "display": "Ramos Mejía, Partido de La Matanza, Buenos Aires, Argentina",
+  "q": "RAMOS MEJÍA, Buenos Aires, Argentina"
+ },
+ "RANELAGH": {
+  "lat": -34.7893823,
+  "lon": -58.2031834,
+  "display": "Ranelagh, Avenida Doctor Albert Sabin, Ranelagh, Partido de Berazategui, Buenos Aires, B1886, Argentina",
+  "q": "RANELAGH, Buenos Aires, Argentina"
+ },
+ "RINGUELET": {
+  "lat": -34.8814172,
+  "lon": -57.9960821,
+  "display": "Ringuelet, Calle 508, Ringuelet, Partido de La Plata, Buenos Aires, 1901, Argentina",
+  "q": "RINGUELET, Buenos Aires, Argentina"
+ },
+ "SAN ANTONIO DE PADUA": {
+  "lat": -34.6674521,
+  "lon": -58.6986561,
+  "display": "San Antonio de Padua, Partido de Merlo, Buenos Aires, Argentina",
+  "q": "SAN ANTONIO DE PADUA, Buenos Aires, Argentina"
+ },
+ "SAN CARLOS": {
+  "lat": -36.8915505,
+  "lon": -60.2969887,
+  "display": "San Carlos, Partido de Olavarría, Buenos Aires, Argentina",
+  "q": "SAN CARLOS, Buenos Aires, Argentina"
+ },
+ "SAN FERNANDO": {
+  "lat": -34.4471919,
+  "lon": -58.5701505,
+  "display": "San Fernando, Partido de San Fernando, Buenos Aires, Argentina",
+  "q": "SAN FERNANDO, Buenos Aires, Argentina"
+ },
+ "SAN ISIDRO": {
+  "lat": -34.4739792,
+  "lon": -58.5264866,
+  "display": "San Isidro, Partido de San Isidro, Buenos Aires, 1642, Argentina",
+  "q": "SAN ISIDRO, Buenos Aires, Argentina"
+ },
+ "SAN MARTÍN": {
+  "lat": -34.5771577,
+  "lon": -58.5377237,
+  "display": "Ciudad del Libertador General San Martín, Partido de General San Martín, Buenos Aires, B1650, Argentina",
+  "q": "SAN MARTÍN, Buenos Aires, Argentina"
+ },
+ "SAN MIGUEL": {
+  "lat": -34.543006,
+  "lon": -58.711966,
+  "display": "San Miguel, Partido de San Miguel, Buenos Aires, B1663, Argentina",
+  "q": "SAN MIGUEL, Buenos Aires, Argentina"
+ },
+ "SARANDÍ": {
+  "lat": -34.680758,
+  "lon": -58.3463289,
+  "display": "Sarandí, Partido de Avellaneda, Buenos Aires, 1872, Argentina",
+  "q": "SARANDÍ, Buenos Aires, Argentina"
+ },
+ "SOURIGUES": {
+  "lat": -34.806588,
+  "lon": -58.2127348,
+  "display": "Sourigues, Avenida Doctor Albert Sabin, Villa Giambruno, Sourigues, Partido de Berazategui, Buenos Aires, B1886, Argentina",
+  "q": "SOURIGUES, Buenos Aires, Argentina"
+ },
+ "SÁENZ PEÑA": {
+  "lat": -34.6094069,
+  "lon": -58.3867508,
+  "display": "Sáenz Peña, Avenida de Mayo, Monserrat, Buenos Aires, Comuna 1, Ciudad Autónoma de Buenos Aires, C1089AAB, Argentina",
+  "q": "SÁENZ PEÑA, Buenos Aires, Argentina"
+ },
+ "TIGRE": {
+  "lat": -34.4235341,
+  "lon": -58.5817628,
+  "display": "Tigre, Luis García, Tigre, Partido de Tigre, Buenos Aires, 1648, Argentina",
+  "q": "TIGRE, Buenos Aires, Argentina"
+ },
+ "TOLOSA": {
+  "lat": -34.8909143,
+  "lon": -57.9680852,
+  "display": "Tolosa, Calle 528 Bis, Tolosa, Partido de La Plata, Buenos Aires, B1900CHM, Argentina",
+  "q": "TOLOSA, Buenos Aires, Argentina"
+ },
+ "TORTUGUITAS": {
+  "lat": -34.4705116,
+  "lon": -58.7587082,
+  "display": "Tortuguitas, Partido de Malvinas Argentinas, Buenos Aires, 1667, Argentina",
+  "q": "TORTUGUITAS, Buenos Aires, Argentina"
+ },
+ "VALENTÍN ALSINA": {
+  "lat": -34.6719714,
+  "lon": -58.4130153,
+  "display": "Valentín Alsina, Partido de Lanús, Buenos Aires, Argentina",
+  "q": "VALENTÍN ALSINA, Buenos Aires, Argentina"
+ },
+ "VICENTE LÓPEZ": {
+  "lat": -34.525763,
+  "lon": -58.4748977,
+  "display": "Vicente López, Partido de Vicente López, Buenos Aires, Argentina",
+  "q": "VICENTE LÓPEZ, Buenos Aires, Argentina"
+ },
+ "VILLA ADELINA": {
+  "lat": -34.5188426,
+  "lon": -58.5486682,
+  "display": "Villa Adelina, Partido de San Isidro, Buenos Aires, Argentina",
+  "q": "VILLA ADELINA, Buenos Aires, Argentina"
+ },
+ "VILLA BALLESTER": {
+  "lat": -34.5509077,
+  "lon": -58.5559691,
+  "display": "Villa Ballester, 69 - San Martín, Villa General José Tomás Guido, Partido de General San Martín, Buenos Aires, B1653, Argentina",
+  "q": "VILLA BALLESTER, Buenos Aires, Argentina"
+ },
+ "VILLA DOMINICO": {
+  "lat": -34.6938734,
+  "lon": -58.3324019,
+  "display": "Villa Domínico, Partido de Avellaneda, Buenos Aires, Argentina",
+  "q": "VILLA DOMINICO, Buenos Aires, Argentina"
+ },
+ "VILLA ELISA": {
+  "lat": -34.8510614,
+  "lon": -58.0873132,
+  "display": "Villa Elisa, Partido de La Plata, Buenos Aires, Argentina",
+  "q": "VILLA ELISA, Buenos Aires, Argentina"
+ },
+ "VILLA ELVIRA": {
+  "lat": -34.9295618,
+  "lon": -57.9188553,
+  "display": "Villa Elvira, Partido de La Plata, Buenos Aires, 1914, Argentina",
+  "q": "VILLA ELVIRA, Buenos Aires, Argentina"
+ },
+ "VILLA ESPAÑA": {
+  "lat": -34.7743802,
+  "lon": -58.1950207,
+  "display": "Villa España, Avenida Doctor Luis Agote, Villa España, Partido de Berazategui, Buenos Aires, B1884LVR, Argentina",
+  "q": "VILLA ESPAÑA, Buenos Aires, Argentina"
+ },
+ "VILLA LYNCH": {
+  "lat": -34.5914199,
+  "lon": -58.5247675,
+  "display": "Villa Lynch, Partido de General San Martín, Buenos Aires, B1672, Argentina",
+  "q": "VILLA LYNCH, Buenos Aires, Argentina"
+ },
+ "VILLA RAFFO": {
+  "lat": -34.6087532,
+  "lon": -58.5306969,
+  "display": "Villa Raffo, Partido de Tres de Febrero, Buenos Aires, B1674AOA, Argentina",
+  "q": "VILLA RAFFO, Buenos Aires, Argentina"
+ },
+ "VILLA ROSA": {
+  "lat": -34.4162586,
+  "lon": -58.8721314,
+  "display": "Villa Rosa, Hipólito Yrigoyen, Luchetti, Villa Rosa, Partido del Pilar, Buenos Aires, 1631, Argentina",
+  "q": "VILLA ROSA, Buenos Aires, Argentina"
+ },
+ "VILLA SARMIENTO": {
+  "lat": -34.6351149,
+  "lon": -58.5735769,
+  "display": "Villa Sarmiento, Partido de Morón, Buenos Aires, Argentina",
+  "q": "VILLA SARMIENTO, Buenos Aires, Argentina"
+ },
+ "VILLA TESEI": {
+  "lat": -34.6207685,
+  "lon": -58.638432,
+  "display": "Villa Tesei, Partido de Hurlingham, Buenos Aires, 1688, Argentina",
+  "q": "VILLA TESEI, Buenos Aires, Argentina"
+ },
+ "WILDE": {
+  "lat": -34.6984264,
+  "lon": -58.314592,
+  "display": "Wilde, Partido de Avellaneda, Buenos Aires, 1875, Argentina",
+  "q": "WILDE, Buenos Aires, Argentina"
+ },
+ "WILLIAM C. MORRIS": {
+  "lat": -34.586833,
+  "lon": -58.6602511,
+  "display": "William C. Morris, Partido de Hurlingham, Buenos Aires, B1686IRT, Argentina",
+  "q": "WILLIAM C. MORRIS, Buenos Aires, Argentina"
+ },
+ "ZÁRATE": {
+  "lat": -34.0954713,
+  "lon": -59.0245097,
+  "display": "Zárate, Partido de Zárate, Buenos Aires, 2800, Argentina",
+  "q": "ZÁRATE, Buenos Aires, Argentina"
+ }
+}
